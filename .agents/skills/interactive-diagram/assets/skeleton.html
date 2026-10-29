@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="interactive-diagram" content="skeleton">
+<script>
+window.DIAGRAM = {
+  title: "圖名",
+  takeaway: "讀者看完要懂的那一句結論",
+  concepts: [["概念一", "c1"], ["概念二", "c2"], ["概念三", "c3"]],
+};
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佔位圖</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg: #121826;
+  --card: #1a2232;
+  --card-2: #212b3e;
+  --line: #2c3850;
+  --text: #e8ecf4;
+  --muted: #8f9ab0;
+  --c1: #60a5fa;
+  --c2: #a78bfa;
+  --c3: #f472b6;
+  --c4: #22d3ee;
+  --good: #34d399;
+  --bad: #fbbf24;
+  --on-tone: #121826;
+  --sans: "Public Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --num: "JetBrains Mono", "Noto Sans TC", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --fs-1: 1.25rem;
+  --fs-2: 1rem;
+  --fs-3: 0.8rem;
+  --fs-4: 0.66rem;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #eef2f6;
+    --card: #ffffff;
+    --card-2: #f6f8fb;
+    --line: #d5dce6;
+    --text: #0f172a;
+    --muted: #5b6578;
+    --c1: #2563eb;
+    --c2: #7c3aed;
+    --c3: #be185d;
+    --c4: #0e7490;
+    --good: #047857;
+    --bad: #b45309;
+    --on-tone: #ffffff;
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #eef2f6;
+  --card: #ffffff;
+  --card-2: #f6f8fb;
+  --line: #d5dce6;
+  --text: #0f172a;
+  --muted: #5b6578;
+  --c1: #2563eb;
+  --c2: #7c3aed;
+  --c3: #be185d;
+  --c4: #0e7490;
+  --good: #047857;
+  --bad: #b45309;
+  --on-tone: #ffffff;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 { margin: 0; font-family: var(--sans); font-weight: 700; font-size: var(--fs-1); line-height: 1.2; }
+.num { font-family: var(--num); font-weight: 600; font-variant-numeric: tabular-nums; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.cap { margin: 0; color: var(--muted); font-size: var(--fs-3); }
+.concl { margin: 0; color: var(--text); font-size: var(--fs-2); font-weight: 600; line-height: 1.5; }
+.dot { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--tone, var(--muted)); }
+.badge {
+  font-style: normal;
+  font-size: var(--fs-4);
+  font-weight: 500;
+  color: var(--on-tone);
+  background: var(--tone, var(--bad));
+  border-radius: 999px;
+  padding: 0 6px;
+}
+
+button {
+  font: inherit;
+  font-size: var(--fs-3);
+  color: var(--text);
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--muted); }
+button:disabled { opacity: 0.4; cursor: default; }
+button[aria-pressed="true"] { background: var(--tone, var(--text)); border-color: var(--tone, var(--text)); color: var(--on-tone); }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+
+.seg { display: inline-flex; background: var(--card-2); border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
+.seg button { border: none; background: transparent; color: var(--muted); padding: 3px 12px; }
+.seg button[aria-selected="true"], .seg button[aria-pressed="true"] { background: var(--text); color: var(--on-tone); font-weight: 500; }
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 18px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: var(--line); }
+input[type="range"]::-moz-range-track { height: 4px; border-radius: 2px; background: var(--line); }
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: var(--tone, var(--text));
+  border: 2px solid var(--bg);
+}
+input[type="range"]::-moz-range-thumb { width: 10px; height: 10px; border-radius: 50%; background: var(--tone, var(--text)); border: 2px solid var(--bg); }
+input[type="range"]:focus-visible { border-radius: 4px; }
+output { font-family: var(--num); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+canvas { display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body { min-height: 260px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.top { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; }
+.top h1 { font-size: 1.15rem; }
+.tag {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border: 1px dashed var(--line);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--muted); }
+.stage { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.take { margin: 0; font-size: 0.88rem; color: var(--text); }
+.take span { margin-right: 6px; font-size: 0.75rem; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: 0.75rem; color: var(--muted); }
+.chips li { display: inline-flex; align-items: center; gap: 5px; }
+</style>
+</head>
+<body>
+<header class="top"><h1 id="title"></h1><span class="tag">佔位圖 · 製作中</span></header>
+<main class="stage card"><canvas id="ghost"></canvas></main>
+<footer class="foot"><p class="take"><span>這張圖要講</span><b id="take-text"></b></p><ul id="chips" class="chips" aria-label="概念與顏色"></ul></footer>
+<script>
+const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const theme = (() => {
+  const query = window.matchMedia("(prefers-color-scheme: dark)");
+  let fixed = false;
+  const set = (t) => {
+    if (document.documentElement.dataset.theme === t) return;
+    document.documentElement.dataset.theme = t;
+    document.dispatchEvent(new Event("themechange"));
+  };
+  set(query.matches ? "dark" : "light");
+  query.addEventListener("change", (e) => { if (!fixed) set(e.matches ? "dark" : "light"); });
+  window.addEventListener("message", (e) => {
+    const d = e.data;
+    if (e.source !== window.parent || !d || d.type !== "theme" || (d.theme !== "light" && d.theme !== "dark")) return;
+    fixed = true;
+    set(d.theme);
+  });
+  return () => document.documentElement.dataset.theme;
+})();
+
+function token(name) {
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+}
+
+function fitCanvas(canvas) {
+  const r = canvas.getBoundingClientRect();
+  if (r.width === 0 || r.height === 0) return null;
+  const dpr = window.devicePixelRatio || 1;
+  const pw = Math.round(r.width * dpr), ph = Math.round(r.height * dpr);
+  if (canvas.width !== pw || canvas.height !== ph) {
+    canvas.width = pw;
+    canvas.height = ph;
+  }
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return { ctx, w: r.width, h: r.height };
+}
+
+function onRedraw(fn) {
+  let queued = false;
+  const run = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; fn(); });
+  };
+  new ResizeObserver(run).observe(document.body);
+  document.addEventListener("themechange", run);
+  if (document.fonts) document.fonts.ready.then(run);
+}
+
+function animate(frame, { playing = !REDUCED, onChange = () => {} } = {}) {
+  let visible = true, last = 0, id = 0, t = 0;
+  const tick = (now) => {
+    const dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
+    last = now;
+    t += dt;
+    frame(dt, t);
+    id = requestAnimationFrame(tick);
+  };
+  const sync = () => {
+    const run = ctl.playing && visible && !document.hidden;
+    if (run && !id) { last = 0; id = requestAnimationFrame(tick); }
+    if (!run && id) { cancelAnimationFrame(id); id = 0; }
+  };
+  const ctl = {
+    playing,
+    play() { ctl.playing = true; sync(); onChange(true); },
+    pause() { ctl.playing = false; sync(); onChange(false); },
+    toggle() { ctl.playing ? ctl.pause() : ctl.play(); },
+  };
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; sync(); }).observe(document.body);
+  document.addEventListener("visibilitychange", sync);
+  sync();
+  return ctl;
+}
+
+const D = Object.assign({ title: "互動圖", takeaway: "", concepts: [] }, window.DIAGRAM || {});
+if (!D.concepts.length) D.concepts = [["", "c1"], ["", "c2"]];
+D.concepts = D.concepts.slice(0, 4);
+
+function applyConcepts() {
+  const light = theme() === "light";
+  D.concepts.forEach(([, a, b], i) => {
+    document.documentElement.style.setProperty(`--k${i}`, b ? (light ? b : a) : `var(--${a})`);
+  });
+}
+applyConcepts();
+document.addEventListener("themechange", applyConcepts);
+
+document.title = D.title + " (佔位圖)";
+document.getElementById("title").textContent = D.title;
+document.getElementById("take-text").textContent = D.takeaway || "(結論句待補)";
+const chips = document.getElementById("chips");
+D.concepts.forEach(([name], i) => {
+  if (!name) return;
+  const li = document.createElement("li");
+  li.innerHTML = `<i class="dot" style="--tone: var(--k${i})"></i>`;
+  li.append(name);
+  chips.append(li);
+});
+
+const cv = document.getElementById("ghost");
+cv.setAttribute("aria-label", "佔位圖：正式的圖還在製作");
+
+const PAD = 14;
+const TAU = Math.PI * 2;
+let clock = REDUCED ? 23 : 0;
+
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const hash = (i, k) => { const s = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return s - Math.floor(s); };
+
+function palette() {
+  return { tones: D.concepts.map((_, i) => token(`--k${i}`)), line: token("--line") };
+}
+
+function grid(w, h) {
+  const step = w < 480 ? 46 : 58;
+  const cols = Math.max(2, Math.floor((w - PAD * 2) / step)), rows = Math.max(2, Math.floor((h - PAD * 2) / step));
+  const gx = (w - cols * step) / 2, gy = (h - rows * step) / 2;
+  const xs = Array.from({ length: cols + 1 }, (_, i) => gx + i * step);
+  const ys = Array.from({ length: rows + 1 }, (_, i) => gy + i * step);
+  return { step, xs, ys };
+}
+
+function runners(G, w, h) {
+  const out = [];
+  const count = Math.min(8, Math.max(4, G.ys.length + G.xs.length - 2));
+  const nh = Math.ceil(count / 2), nv = Math.floor(count / 2);
+  const pick = (arr, k, n) => arr[Math.min(arr.length - 1, Math.floor(((k + 0.5) / n) * arr.length))];
+  for (let i = 0; i < count; i++) {
+    const horiz = i % 2 === 0, k = Math.floor(i / 2);
+    const lane = horiz ? pick(G.ys, k, nh) : pick(G.xs, k, nv);
+    const len = horiz ? w : h;
+    const speed = (12 + 12 * hash(i, 2)) * (i % 4 < 2 ? 1 : -1);
+    out.push({ horiz, lane, len, speed, offset: hash(i, 4) * len, tone: i % D.concepts.length });
+  }
+  return out;
+}
+
+function render() {
+  const c = fitCanvas(cv);
+  if (!c) return;
+  const { ctx, w, h } = c;
+  const P = palette();
+  const G = grid(w, h);
+  ctx.clearRect(0, 0, w, h);
+
+  ctx.strokeStyle = P.line;
+  ctx.lineWidth = 1;
+  ctx.globalAlpha = 0.55;
+  ctx.beginPath();
+  G.xs.forEach((x) => { ctx.moveTo(x, G.ys[0]); ctx.lineTo(x, G.ys[G.ys.length - 1]); });
+  G.ys.forEach((y) => { ctx.moveTo(G.xs[0], y); ctx.lineTo(G.xs[G.xs.length - 1], y); });
+  ctx.stroke();
+
+  const glow = new Map();
+  runners(G, w, h).forEach((r) => {
+    const span = r.len + 120;
+    const s = (((r.offset + r.speed * clock) % span) + span) % span - 60;
+    const edge = clamp(Math.min(s, r.len - s) / 60);
+    const dir = Math.sign(r.speed);
+    const px = r.horiz ? s : r.lane, py = r.horiz ? r.lane : s;
+    const tail = 34;
+    const tx = r.horiz ? s - dir * tail : r.lane, ty = r.horiz ? r.lane : s - dir * tail;
+    const g = ctx.createLinearGradient(tx, ty, px, py);
+    g.addColorStop(0, "rgba(0,0,0,0)");
+    g.addColorStop(1, P.tones[r.tone]);
+    ctx.globalAlpha = 0.5 * edge;
+    ctx.strokeStyle = g;
+    ctx.lineWidth = 1.4;
+    ctx.beginPath();
+    ctx.moveTo(tx, ty);
+    ctx.lineTo(px, py);
+    ctx.stroke();
+    ctx.fillStyle = P.tones[r.tone];
+    ctx.globalAlpha = 0.7 * edge;
+    ctx.beginPath();
+    ctx.arc(px, py, 1.8, 0, TAU);
+    ctx.fill();
+    (r.horiz ? G.xs : G.ys).forEach((v, k) => {
+      const d = Math.abs(v - s);
+      if (d > 18) return;
+      const key = r.horiz ? `${k},${G.ys.indexOf(r.lane)}` : `${G.xs.indexOf(r.lane)},${k}`;
+      const a = (1 - d / 18) * edge;
+      if (!glow.has(key) || glow.get(key).a < a) glow.set(key, { a, tone: r.tone, x: r.horiz ? v : r.lane, y: r.horiz ? r.lane : v });
+    });
+  });
+  glow.forEach(({ a, tone, x, y }) => {
+    ctx.fillStyle = P.tones[tone];
+    ctx.globalAlpha = 0.16 * a;
+    ctx.beginPath();
+    ctx.arc(x, y, 7, 0, TAU);
+    ctx.fill();
+    ctx.strokeStyle = P.tones[tone];
+    ctx.globalAlpha = 0.45 * a;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(x - 5, y); ctx.lineTo(x + 5, y);
+    ctx.moveTo(x, y - 5); ctx.lineTo(x, y + 5);
+    ctx.stroke();
+  });
+  ctx.globalAlpha = 1;
+}
+
+animate((dt) => { clock += dt; render(); });
+onRedraw(render);
+</script>
+</body>
+</html>

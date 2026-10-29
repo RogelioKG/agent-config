@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AM / FM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>AM / FM</h1>
+    <div class="seg" role="tablist" aria-label="檢視">
+      <button role="tab" id="tab-wave" aria-selected="true" aria-controls="view-wave">波形</button>
+      <button role="tab" id="tab-spec" aria-selected="false" aria-controls="view-spec">頻譜</button>
+    </div>
+    <p id="play-info" class="play-info" aria-live="polite" hidden></p>
+    <div class="buttons">
+      <button id="btn-play" type="button" aria-pressed="true">暫停</button>
+      <button id="btn-am" class="b-am" type="button" aria-pressed="false">AM 的感覺</button>
+      <button id="btn-fm" class="b-fm" type="button" aria-pressed="false">FM 的感覺</button>
+    </div>
+  </header>
+
+  <section class="sliders card" aria-label="參數">
+    <label class="ctl"><span><i class="dot k-msg"></i><span>訊息頻率 f<sub>m</sub></span><output id="o-fm"></output></span>
+      <input type="range" class="k-msg" data-key="fm" aria-label="訊息頻率" min="1" max="10" step="0.5" value="2" /></label>
+    <label class="ctl"><span><i class="dot k-msg"></i><span>訊息振幅 A</span><output id="o-A"></output></span>
+      <input type="range" class="k-msg" data-key="A" aria-label="訊息振幅" min="0" max="1.5" step="0.05" value="0.7" /></label>
+    <label class="ctl"><span><i class="dot k-car"></i><span>載波頻率 f<sub>c</sub></span><output id="o-fc"></output></span>
+      <input type="range" class="k-car" data-key="fc" aria-label="載波頻率" min="20" max="80" step="1" value="30" /></label>
+    <label class="ctl"><span><i class="dot k-noise"></i><span>雜訊</span><output id="o-noise"></output></span>
+      <input type="range" class="k-noise" data-key="noise" aria-label="雜訊" min="0" max="0.5" step="0.05" value="0" /></label>
+  </section>
+
+  <main class="stage card">
+    <div id="view-wave" class="view waves" role="tabpanel" aria-labelledby="tab-wave">
+      <div class="row"><span class="lab" data-overlay><i class="dot k-msg"></i>訊息</span><div class="plot"><canvas id="c-msg" aria-label="訊息波形"></canvas></div></div>
+      <div class="row"><span class="lab" data-overlay><i class="dot k-car"></i>載波<em id="badge-slow" class="badge" title="載波頻率低於訊息頻率的 5 倍，調變會看不清楚" hidden>載波太慢</em></span><div class="plot"><canvas id="c-car" aria-label="載波波形"></canvas></div></div>
+      <div class="row"><span class="lab" data-overlay><i class="dot k-am"></i>AM<small id="r-m" class="rd"></small><em id="badge-over" class="badge" hidden>過調變</em></span><div class="plot"><canvas id="c-am" aria-label="AM 波形"></canvas></div></div>
+      <div class="row"><span class="lab" data-overlay><i class="dot k-fm"></i>FM<small id="r-beta" class="rd"></small></span><div class="plot"><canvas id="c-fm" aria-label="FM 波形"></canvas></div></div>
+      <p class="concl">AM 變的是<b class="am-t">振幅</b>，FM 變的是<b class="fm-t">疏密</b></p>
+      <details class="more"><summary>怎麼看</summary><p>聲音越大，差距越大；聲音越高，交替越快</p></details>
+    </div>
+
+    <div id="view-spec" class="view spec" role="tabpanel" aria-labelledby="tab-spec" hidden>
+      <div class="bw">
+        <span class="pill am">AM 頻寬 ≈ 2f<sub>m</sub> = <b id="bw-am"></b> Hz</span>
+        <span class="pill fm">FM 頻寬 ≈ 2(Δf+f<sub>m</sub>) = <b id="bw-fm"></b> Hz</span>
+      </div>
+      <div class="plot"><canvas id="c-spec" aria-label="AM 與 FM 頻譜"></canvas></div>
+      <p class="concl">FM 用更寬的頻寬，換來更好的抗雜訊能力</p>
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei','PingFang TC',sans-serif">
+  <desc>palette (色彩登記，主題：___)
+    性質A: #______ 主層 / #______ 次層 / #______ 外框
+    arrow-solid: ___
+    line-dashed: ___
+  </desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c9ced6"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#1f2329" stroke-width="3" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="358" rx="14" fill="#1f2329" stroke="#343a44"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#ece8de">簡短標題</text>
+  <!-- 副標 (樣式見 SKILL.md)：標題右側 x = 40 + 標題寬 + 14，或下一行 y 70 -->
+  <!-- 內容區：x 40 ~ 860；高度依內容調整 viewBox、height 與卡片 rect -->
+</svg>

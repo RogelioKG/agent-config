@@ -1,0 +1,496 @@
+{
+  "topic": "Linux Kernel Roadmap",
+  "title": "Linux Kernel Roadmap",
+  "subtitle": "Arrows point to the next topic · topics in the same row can be learned in any order",
+  "categories": [
+    {
+      "key": "found",
+      "label": "Foundations",
+      "accent": "#8b95a7"
+    },
+    {
+      "key": "tool",
+      "label": "Toolbox",
+      "accent": "#f28fad"
+    },
+    {
+      "key": "flow",
+      "label": "Control Flow",
+      "accent": "#f2b84b"
+    },
+    {
+      "key": "sync",
+      "label": "Concurrency",
+      "accent": "#a78bfa"
+    },
+    {
+      "key": "mem",
+      "label": "Memory",
+      "accent": "#60a5fa"
+    },
+    {
+      "key": "proc",
+      "label": "Processes",
+      "accent": "#34d399"
+    },
+    {
+      "key": "io",
+      "label": "I/O",
+      "accent": "#f7826b"
+    }
+  ],
+  "nodes": {
+    "CGROUP": {
+      "name": "cgroups",
+      "detail": "cpu · memory · io",
+      "cat": "proc"
+    },
+    "MOD": {
+      "name": "Kernel Modules",
+      "detail": "Kbuild · printk",
+      "cat": "tool"
+    },
+    "FTRACE": {
+      "name": "ftrace",
+      "detail": "function_graph",
+      "cat": "tool"
+    },
+    "DRV": {
+      "name": "Device Drivers",
+      "detail": "char devices · DMA",
+      "cat": "io"
+    },
+    "SOFTIRQ": {
+      "name": "Softirqs",
+      "detail": "tasklets · ksoftirqd",
+      "cat": "flow"
+    },
+    "SLEEP": {
+      "name": "Sleeping Locks",
+      "detail": "mutex · rwsem",
+      "cat": "sync"
+    },
+    "PAGE": {
+      "name": "Page Allocator",
+      "detail": "buddy · zones · GFP",
+      "cat": "mem"
+    },
+    "EXC": {
+      "name": "Exceptions",
+      "detail": "IDT · #PF · #GP",
+      "cat": "flow"
+    },
+    "BLOCK": {
+      "name": "Block Layer",
+      "detail": "bio · blk-mq",
+      "cat": "io"
+    },
+    "DEVM": {
+      "name": "Device Model",
+      "detail": "kobject · sysfs",
+      "cat": "io"
+    },
+    "C": {
+      "name": "C Language",
+      "detail": "pointers · macros",
+      "cat": "found"
+    },
+    "SYSC": {
+      "name": "System Calls",
+      "detail": "entry_64 · pt_regs",
+      "cat": "flow"
+    },
+    "SIG": {
+      "name": "Signals",
+      "detail": "signal frame",
+      "cat": "proc"
+    },
+    "EBPF": {
+      "name": "eBPF",
+      "detail": "verifier · maps",
+      "cat": "tool"
+    },
+    "ASM": {
+      "name": "x86-64 Assembly",
+      "detail": "registers · ABI",
+      "cat": "found"
+    },
+    "PGTBL": {
+      "name": "Page Tables",
+      "detail": "pgd · pte · TLB",
+      "cat": "mem"
+    },
+    "SCHED": {
+      "name": "Scheduler",
+      "detail": "EEVDF · runqueues",
+      "cat": "proc"
+    },
+    "NET": {
+      "name": "Networking",
+      "detail": "sockets · sk_buff · TCP",
+      "cat": "io"
+    },
+    "RCU": {
+      "name": "RCU",
+      "detail": "grace periods",
+      "cat": "sync"
+    },
+    "ATOM": {
+      "name": "Atomics",
+      "detail": "atomic_t · barriers",
+      "cat": "sync"
+    },
+    "WQ": {
+      "name": "Workqueues",
+      "detail": "kworker threads",
+      "cat": "flow"
+    },
+    "FAULT": {
+      "name": "Page Faults",
+      "detail": "demand paging · COW",
+      "cat": "mem"
+    },
+    "PROC": {
+      "name": "Process Creation",
+      "detail": "clone · exec",
+      "cat": "proc"
+    },
+    "IRQ": {
+      "name": "Hardware IRQs",
+      "detail": "APIC · request_irq",
+      "cat": "flow"
+    },
+    "DISKFS": {
+      "name": "Disk Filesystems",
+      "detail": "ext4 · journaling",
+      "cat": "io"
+    },
+    "SPIN": {
+      "name": "Spinlocks",
+      "detail": "irqsave · preemption",
+      "cat": "sync"
+    },
+    "NS": {
+      "name": "Namespaces",
+      "detail": "pid · mount · user",
+      "cat": "proc"
+    },
+    "CTX": {
+      "name": "Context Switch",
+      "detail": "task_struct · current",
+      "cat": "proc"
+    },
+    "ASPACE": {
+      "name": "Address Space",
+      "detail": "mm_struct · VMAs",
+      "cat": "mem"
+    },
+    "BUILD": {
+      "name": "Kernel Build",
+      "detail": "Kconfig · QEMU · gdb",
+      "cat": "tool"
+    },
+    "IDIOM": {
+      "name": "Kernel Idioms",
+      "detail": "list_head · rbtree",
+      "cat": "tool"
+    },
+    "VFS": {
+      "name": "VFS",
+      "detail": "inode · dentry · file",
+      "cat": "io"
+    },
+    "TIMER": {
+      "name": "Timers",
+      "detail": "jiffies · hrtimer",
+      "cat": "flow"
+    },
+    "API": {
+      "name": "Linux API",
+      "detail": "fork · mmap · signals",
+      "cat": "found"
+    },
+    "PCACHE": {
+      "name": "Page Cache",
+      "detail": "address_space · folios",
+      "cat": "io"
+    },
+    "ARCH": {
+      "name": "x86-64 Architecture",
+      "detail": "rings · paging · IDT",
+      "cat": "found"
+    },
+    "SLAB": {
+      "name": "Slab Allocator",
+      "detail": "kmalloc · SLUB",
+      "cat": "mem"
+    },
+    "OS": {
+      "name": "OS Concepts",
+      "detail": "processes · VM",
+      "cat": "found"
+    }
+  },
+  "edges": [
+    [
+      "C",
+      "ASM"
+    ],
+    [
+      "ASM",
+      "ARCH"
+    ],
+    [
+      "C",
+      "OS"
+    ],
+    [
+      "OS",
+      "API"
+    ],
+    [
+      "API",
+      "BUILD"
+    ],
+    [
+      "BUILD",
+      "MOD"
+    ],
+    [
+      "MOD",
+      "IDIOM"
+    ],
+    [
+      "SYSC",
+      "FTRACE"
+    ],
+    [
+      "FTRACE",
+      "EBPF"
+    ],
+    [
+      "ATOM",
+      "SPIN"
+    ],
+    [
+      "IRQ",
+      "SPIN"
+    ],
+    [
+      "SPIN",
+      "PAGE"
+    ],
+    [
+      "PAGE",
+      "SLAB"
+    ],
+    [
+      "PAGE",
+      "PGTBL"
+    ],
+    [
+      "SLAB",
+      "CTX"
+    ],
+    [
+      "CTX",
+      "SCHED"
+    ],
+    [
+      "SCHED",
+      "PROC"
+    ],
+    [
+      "SYSC",
+      "PROC"
+    ],
+    [
+      "SCHED",
+      "SLEEP"
+    ],
+    [
+      "SLEEP",
+      "RCU"
+    ],
+    [
+      "PROC",
+      "SIG"
+    ],
+    [
+      "SCHED",
+      "SOFTIRQ"
+    ],
+    [
+      "SOFTIRQ",
+      "TIMER"
+    ],
+    [
+      "TIMER",
+      "WQ"
+    ],
+    [
+      "PROC",
+      "WQ"
+    ],
+    [
+      "PROC",
+      "ASPACE"
+    ],
+    [
+      "SLEEP",
+      "ASPACE"
+    ],
+    [
+      "ASPACE",
+      "FAULT"
+    ],
+    [
+      "PGTBL",
+      "FAULT"
+    ],
+    [
+      "EXC",
+      "FAULT"
+    ],
+    [
+      "PROC",
+      "VFS"
+    ],
+    [
+      "RCU",
+      "VFS"
+    ],
+    [
+      "VFS",
+      "PCACHE"
+    ],
+    [
+      "FAULT",
+      "PCACHE"
+    ],
+    [
+      "WQ",
+      "BLOCK"
+    ],
+    [
+      "PCACHE",
+      "DISKFS"
+    ],
+    [
+      "BLOCK",
+      "DISKFS"
+    ],
+    [
+      "VFS",
+      "DEVM"
+    ],
+    [
+      "DEVM",
+      "DRV"
+    ],
+    [
+      "WQ",
+      "DRV"
+    ],
+    [
+      "VFS",
+      "NET"
+    ],
+    [
+      "TIMER",
+      "NET"
+    ],
+    [
+      "VFS",
+      "NS"
+    ],
+    [
+      "VFS",
+      "CGROUP"
+    ]
+  ],
+  "junctions": [
+    {
+      "from": [
+        "ARCH",
+        "IDIOM"
+      ],
+      "to": [
+        "EXC",
+        "SYSC",
+        "IRQ",
+        "ATOM"
+      ]
+    }
+  ],
+  "same_rank": [
+    [
+      "EXC",
+      "SYSC",
+      "IRQ",
+      "ATOM"
+    ]
+  ],
+  "minlen": [
+    [
+      "VFS",
+      "NS",
+      3
+    ],
+    [
+      "VFS",
+      "CGROUP",
+      3
+    ],
+    [
+      "PROC",
+      "SIG",
+      1
+    ],
+    [
+      "VFS",
+      "NET",
+      2
+    ]
+  ],
+  "order": [
+    "CGROUP",
+    "MOD",
+    "FTRACE",
+    "DRV",
+    "SOFTIRQ",
+    "SLEEP",
+    "PAGE",
+    "EXC",
+    "BLOCK",
+    "DEVM",
+    "C",
+    "SYSC",
+    "SIG",
+    "EBPF",
+    "ASM",
+    "PGTBL",
+    "SCHED",
+    "NET",
+    "RCU",
+    "ATOM",
+    "WQ",
+    "FAULT",
+    "PROC",
+    "IRQ",
+    "DISKFS",
+    "SPIN",
+    "NS",
+    "CTX",
+    "ASPACE",
+    "BUILD",
+    "IDIOM",
+    "VFS",
+    "TIMER",
+    "API",
+    "PCACHE",
+    "ARCH",
+    "SLAB",
+    "OS"
+  ]
+}
