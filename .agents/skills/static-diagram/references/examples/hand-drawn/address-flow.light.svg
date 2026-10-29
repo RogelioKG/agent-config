@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 322" width="640" height="322" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：手畫範例)
+    hit 的路: blue
+    miss 的路 (多花時間): amber
+  </desc>
+  <rect x="1" y="1" width="638" height="320" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <defs>
+    <marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b25209"/>
+    </marker>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1"/>
+    </marker>
+  </defs>
+  <text x="40.0" y="60.0" font-size="20" font-weight="700" fill="#0f172a">位址怎麼換成實體位址</text>
+  <text x="254.0" y="60.0" font-size="13" font-weight="400" fill="#5b6578">TLB miss 時才走 page table</text>
+  <path d="M160 114 L260 114" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)"/>
+  <path d="M380 114 L480 114" fill="none" stroke="#2563eb" stroke-width="1.4" marker-end="url(#ah-blue)"/>
+  <path d="M320 136 L320 200" fill="none" stroke="#b25209" stroke-width="1.4" marker-end="url(#ah-amber)"/>
+  <path d="M380 222 L540 222 L540 136" fill="none" stroke="#b25209" stroke-width="1.4" marker-end="url(#ah-amber)"/>
+  <rect x="40" y="92" width="120" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="100.0" y="119.2" font-size="15" font-weight="600" text-anchor="middle" fill="#0f172a">虛擬位址</text>
+  <rect x="260" y="92" width="120" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="320.0" y="119.2" font-size="15" font-weight="600" text-anchor="middle" fill="#0f172a">TLB</text>
+  <rect x="480" y="92" width="120" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="540.0" y="119.2" font-size="15" font-weight="600" text-anchor="middle" fill="#0f172a">實體位址</text>
+  <rect x="260" y="200" width="120" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="320.0" y="227.2" font-size="15" font-weight="600" text-anchor="middle" fill="#0f172a">page table</text>
+  <text x="392.0" y="106.0" font-size="13" font-weight="400" fill="#2563eb">hit</text>
+  <text x="328.0" y="172.0" font-size="13" font-weight="400" fill="#b25209">miss</text>
+  <text x="392.0" y="214.0" font-size="13" font-weight="400" fill="#b25209">walk</text>
+  <!-- 圖例 -->
+  <path d="M40 275H62" stroke="#2563eb" stroke-width="1.4" marker-end="url(#ah-blue)"/>
+  <text x="68.0" y="279.0" font-size="13" font-weight="400" fill="#334155">hit 的路</text>
+  <path d="M134.54 275H156.54" stroke="#b25209" stroke-width="1.4" marker-end="url(#ah-amber)"/>
+  <text x="162.5" y="279.0" font-size="13" font-weight="400" fill="#334155">miss 的路 (多花時間)</text>
+</svg>

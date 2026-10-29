@@ -1,0 +1,11 @@
+.claude/*
+!.claude/CLAUDE.md
+!.claude/settings.json
+!.claude/agents
+!.claude/skills
+!.claude/themes
+
+__pycache__/
+
+# impeccable review screenshots (regenerated on demand)
+.agents/skills/*/.impeccable/review/
