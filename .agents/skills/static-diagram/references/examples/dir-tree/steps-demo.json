@@ -1,0 +1,57 @@
+{
+  "name": "steps-demo",
+  "topic": "dir-tree 逐步測試",
+  "title": "程式放在哪",
+  "subtitle": "全貌",
+  "tags": [
+    {
+      "key": "src",
+      "label": "原始碼",
+      "hue": "blue"
+    },
+    {
+      "key": "gen",
+      "label": "產生物",
+      "hue": "violet"
+    },
+    {
+      "key": "hot",
+      "label": "常改",
+      "kind": "mark",
+      "hue": "pink"
+    },
+    {
+      "key": "ignored",
+      "label": "不進 Git",
+      "kind": "excluded"
+    }
+  ],
+  "legend": {
+    "category": "類別"
+  },
+  "tree": "app/\n  src/ [src]\n    main.py [hot]  # 進入點\n    util/\n      io.py\n      … 6 個模組\n  tests/ [src]\n    test_io.py\n  build/ [gen] [ignored]  # 每次重建\n    app.whl\n  README.md",
+  "steps": [
+    {},
+    {
+      "subtitle": "原始碼",
+      "focus": [
+        "src/"
+      ]
+    },
+    {
+      "subtitle": "加上測試",
+      "add": [
+        "tests/"
+      ]
+    },
+    {
+      "subtitle": "加上產生物",
+      "add": [
+        "build/"
+      ],
+      "focus": [
+        "build/"
+      ]
+    }
+  ]
+}

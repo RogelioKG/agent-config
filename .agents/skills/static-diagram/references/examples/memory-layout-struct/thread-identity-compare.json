@@ -1,0 +1,258 @@
+{
+  "name": "thread-identity-compare",
+  "unit": "byte",
+  "topic": "thread 與 process 的識別",
+  "title": "thread 之間共用什麼",
+  "subtitle": "verifier 實測值，欄位依 Linux 5.15.135 的 offset 排列",
+  "steps": 2,
+  "meanings": [
+    {
+      "key": "per-task",
+      "hue": "blue",
+      "label": "每個 thread 各一份"
+    },
+    {
+      "key": "shared",
+      "hue": "violet",
+      "label": "同 process 共用"
+    }
+  ],
+  "types": {
+    "task_struct": {
+      "size": "0x1c40",
+      "fields": [
+        {
+          "name": "stack",
+          "offset": "0x20",
+          "size": 8,
+          "meaning": "per-task"
+        },
+        {
+          "name": "mm",
+          "offset": "0x4a8",
+          "size": 8,
+          "meaning": "shared"
+        },
+        {
+          "name": "pid",
+          "offset": "0x560",
+          "size": 4,
+          "meaning": "per-task"
+        },
+        {
+          "name": "tgid",
+          "offset": "0x564",
+          "size": 4,
+          "meaning": "shared"
+        }
+      ]
+    },
+    "mm_struct": {
+      "size": "0x3f8",
+      "fields": [
+        {
+          "name": "pgd",
+          "offset": "0x50",
+          "size": 8,
+          "meaning": "shared"
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "kstack-91",
+      "kind": "block",
+      "label": "kernel stack",
+      "meaning": "per-task",
+      "at": [
+        56,
+        120
+      ]
+    },
+    {
+      "id": "kstack-92",
+      "kind": "block",
+      "label": "kernel stack",
+      "meaning": "per-task",
+      "at": [
+        336,
+        120
+      ]
+    },
+    {
+      "id": "kstack-99",
+      "kind": "block",
+      "label": "kernel stack",
+      "meaning": "per-task",
+      "step": 2,
+      "at": [
+        564,
+        120
+      ]
+    },
+    {
+      "id": "task-91",
+      "kind": "struct",
+      "type": "task_struct",
+      "address": "0xffff908701310fc0",
+      "meaning": "per-task",
+      "values": {
+        "stack": "0xffffa656800f4000",
+        "pid": "91",
+        "tgid": "89"
+      },
+      "at": [
+        56,
+        201
+      ]
+    },
+    {
+      "id": "task-92",
+      "kind": "struct",
+      "type": "task_struct",
+      "address": "0xffff908701310000",
+      "meaning": "per-task",
+      "values": {
+        "stack": "0xffffa65680250000",
+        "pid": "92",
+        "tgid": "89"
+      },
+      "at": [
+        336,
+        201
+      ]
+    },
+    {
+      "id": "task-99",
+      "kind": "struct",
+      "type": "task_struct",
+      "step": 2,
+      "address": "0xffff908702512f40",
+      "meaning": "per-task",
+      "values": {
+        "stack": "0xffffa65680260000",
+        "pid": "99",
+        "tgid": "99"
+      },
+      "at": [
+        564,
+        201
+      ]
+    },
+    {
+      "id": "mm-89",
+      "kind": "struct",
+      "type": "mm_struct",
+      "values": {
+        "pgd": "0xffff9087011a4000"
+      },
+      "at": [
+        196,
+        479
+      ]
+    },
+    {
+      "id": "mm-99",
+      "kind": "struct",
+      "type": "mm_struct",
+      "step": 2,
+      "values": {
+        "pgd": "0xffff908701392000"
+      },
+      "at": [
+        604,
+        479
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "tgid-89",
+      "label": "同一個 process 的 thread",
+      "members": [
+        "kstack-91",
+        "kstack-92",
+        "task-91",
+        "task-92",
+        "mm-89"
+      ]
+    },
+    {
+      "id": "tgid-99",
+      "label": "fork 出的 process",
+      "members": [
+        "kstack-99",
+        "task-99",
+        "mm-99"
+      ],
+      "step": 2
+    }
+  ],
+  "positions": false,
+  "arrows": [
+    {
+      "from": "task-91.stack",
+      "to": "kstack-91",
+      "start": "top",
+      "start_at": 0.93,
+      "end": "bottom",
+      "end_at": 0.878
+    },
+    {
+      "from": "task-92.stack",
+      "to": "kstack-92",
+      "start": "top",
+      "start_at": 0.93,
+      "end": "bottom",
+      "end_at": 0.878
+    },
+    {
+      "from": "task-99.stack",
+      "to": "kstack-99",
+      "start": "top",
+      "start_at": 0.93,
+      "end": "bottom",
+      "end_at": 0.878
+    },
+    {
+      "from": "task-91.mm",
+      "to": "mm-89",
+      "start": "right",
+      "via": [
+        [
+          258,
+          333
+        ]
+      ],
+      "end": "top",
+      "end_at": 0.444
+    },
+    {
+      "from": "task-92.mm",
+      "to": "mm-89",
+      "start": "left",
+      "via": [
+        [
+          314,
+          333
+        ]
+      ],
+      "end": "top",
+      "end_at": 0.556
+    },
+    {
+      "from": "task-99.mm",
+      "to": "mm-99",
+      "start": "right",
+      "via": [
+        [
+          764,
+          333
+        ]
+      ],
+      "end": "top",
+      "end_at": 0.889
+    }
+  ]
+}

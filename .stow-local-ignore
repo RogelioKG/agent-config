@@ -1,0 +1,13 @@
+\.git
+\.gitignore
+\.gitattributes
+\.gitmodules
+^/README.*
+^/LICENSE.*
+^/COPYING
+\.stow-local-ignore
+
+^/\.stowrc
+^/tasks
+^/\.claude-plugin$
+^/mcp

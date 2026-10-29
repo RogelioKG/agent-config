@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="interactive-diagram" content="skeleton">
+<script>
+window.DIAGRAM = {
+  title: "圖名",
+  takeaway: "讀者看完要懂的那一句結論",
+  concepts: [["概念一", "blue"], ["概念二", "violet"], ["概念三", "pink"]],
+};
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佔位圖</title>
+<style>
+/* base.css:begin */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap");
+
+/* tokens:begin */
+:where(:root) {
+  --sans: "Public Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, "Noto Sans TC";
+  --num: var(--mono);
+  --num-weight: 600;
+  --fs-figure-title: 1.25rem;
+  --fw-figure-title: 700;
+  --fs-figure-label: 0.9375rem;
+  --fw-figure-label: 600;
+  --fs-figure-text: 0.8125rem;
+  --fw-figure-text: 400;
+  --fs-figure-note: 0.6875rem;
+  --fw-figure-note: 400;
+  --fs-page-display: 2.25rem;
+  --fs-page-display-narrow: 1.875rem;
+  --fw-page-display: 700;
+  --lh-page-display: 1.25;
+  --ls-page-display: -0.02em;
+  --fs-page-headline: 1.625rem;
+  --fw-page-headline: 700;
+  --lh-page-headline: 1.35;
+  --ls-page-headline: -0.015em;
+  --fs-page-subhead: 1.25rem;
+  --fw-page-subhead: 700;
+  --lh-page-subhead: 1.45;
+  --ls-page-subhead: -0.01em;
+  --fs-page-minor: 1.0625rem;
+  --fw-page-minor: 600;
+  --lh-page-minor: 1.5;
+  --fs-page-body: 1.0625rem;
+  --fw-page-body: 400;
+  --lh-page-body: 1.85;
+  --fs-page-meta: 0.96875rem;
+  --fw-page-meta: 400;
+  --lh-page-meta: 1.7;
+  --fs-page-label: 0.90625rem;
+  --fw-page-label: 400;
+  --lh-page-label: 1.45;
+  --fs-page-caption: 0.84375rem;
+  --fw-page-caption: 400;
+  --lh-page-caption: 1.5;
+  --fs-page-code: 0.84375rem;
+  --fw-page-code: 400;
+  --lh-page-code: 1.65;
+  --ff-page-code: var(--mono);
+  --fs-1: var(--fs-figure-title);
+  --fs-2: var(--fs-figure-label);
+  --fs-3: var(--fs-figure-text);
+  --fs-4: var(--fs-figure-note);
+  --sup-ratio: 0.6;
+  --radius-segment: 3px;
+  --radius-focus: 4px;
+  --radius-cell: 6px;
+  --radius-small: 8px;
+  --radius-box: 10px;
+  --radius-container: 12px;
+  --radius-pill: 999px;
+  --stroke-hairline: 1px;
+  --stroke-box: 1.25px;
+  --stroke-line: 1.4px;
+  --stroke-emphasis: 1.75px;
+  --stroke-focus: 2px;
+  --stroke-focus-offset: 2px;
+  --dash-dashed: 4 3;
+  --dash-dotted: 1 4;
+  --disabled-opacity: 0.4;
+  --ease-enter: cubic-bezier(.16, 1, .3, 1);
+  --ease-draw: cubic-bezier(.65, 0, .35, 1);
+  --dur-fade-in: 0.55s;
+  --dur-pop: 0.6s;
+  --dur-draw: 0.9s;
+  --dur-rise: 0.45s;
+  --dur-dim: 0.4s;
+  --dur-toggle: 0.2s;
+  --pop-from-scale: 0.94;
+  --rise-distance: 6px;
+  --dim-opacity: 0.4;
+  --bg-page: #eef2f6;
+  --bg: #ffffff;
+  --bg-soft: #f8fafc;
+  --bg-muted: #f1f5f9;
+  --bg-deep: #e2e8f0;
+  --guide: #e9eef4;
+  --line: #e2e8f0;
+  --line-strong: #cbd5e1;
+  --ink: #0f172a;
+  --ink-2: #334155;
+  --muted: #5b6578;
+  --on-tone: #ffffff;
+  --blue: #2563eb;
+  --blue-soft: #eff6ff;
+  --violet: #7e22ce;
+  --violet-soft: #faf5ff;
+  --pink: #be185d;
+  --pink-soft: #fdf2f8;
+  --cyan: #0e7490;
+  --cyan-soft: #ecfeff;
+  --emerald: #047857;
+  --emerald-soft: #ecfdf5;
+  --amber: #b25209;
+  --amber-soft: #fffbeb;
+  --shadow: 0 8px 24px -8px rgb(15 23 42 / 0.18);
+  --scrim: rgb(15 23 42 / 0.3);
+  color-scheme: light;
+}
+
+:where(:root[data-theme="dark"]) {
+  --bg-page: #020617;
+  --bg: #020617;
+  --bg-soft: #0a1122;
+  --bg-muted: #111a2e;
+  --bg-deep: #1e293b;
+  --guide: #172033;
+  --line: #1e293b;
+  --line-strong: #334155;
+  --ink: #e2e8f0;
+  --ink-2: #cbd5e1;
+  --muted: #94a3b8;
+  --on-tone: #020617;
+  --blue: #60a5fa;
+  --blue-soft: #14233c;
+  --violet: #a78bfa;
+  --violet-soft: #1d203c;
+  --pink: #f472b6;
+  --pink-soft: #261d34;
+  --cyan: #22d3ee;
+  --cyan-soft: #0d283a;
+  --emerald: #34d399;
+  --emerald-soft: #0f2830;
+  --amber: #fbbf24;
+  --amber-soft: #272622;
+  --shadow: 0 8px 24px -8px rgb(0 0 0 / 0.6);
+  --scrim: rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme="light"])) {
+    --bg-page: #020617;
+    --bg: #020617;
+    --bg-soft: #0a1122;
+    --bg-muted: #111a2e;
+    --bg-deep: #1e293b;
+    --guide: #172033;
+    --line: #1e293b;
+    --line-strong: #334155;
+    --ink: #e2e8f0;
+    --ink-2: #cbd5e1;
+    --muted: #94a3b8;
+    --on-tone: #020617;
+    --blue: #60a5fa;
+    --blue-soft: #14233c;
+    --violet: #a78bfa;
+    --violet-soft: #1d203c;
+    --pink: #f472b6;
+    --pink-soft: #261d34;
+    --cyan: #22d3ee;
+    --cyan-soft: #0d283a;
+    --emerald: #34d399;
+    --emerald-soft: #0f2830;
+    --amber: #fbbf24;
+    --amber-soft: #272622;
+    --shadow: 0 8px 24px -8px rgb(0 0 0 / 0.6);
+    --scrim: rgb(0 0 0 / 0.6);
+    color-scheme: dark;
+  }
+}
+/* tokens:end */
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { background: var(--bg-soft); }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg-soft);
+  border: var(--stroke-hairline) solid var(--line);
+  border-radius: var(--radius-container);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: var(--fs-3);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 { margin: 0; font-family: var(--sans); font-weight: var(--fw-figure-title); font-size: var(--fs-1); line-height: 1.2; }
+.num, output { font-family: var(--num); font-weight: var(--num-weight); font-variant-numeric: tabular-nums; }
+.cap { margin: 0; color: var(--muted); font-size: var(--fs-3); }
+.concl { margin: 0; color: var(--ink); font-size: var(--fs-2); font-weight: var(--fw-figure-label); line-height: 1.5; }
+.dot { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: var(--radius-pill); background: var(--tone, var(--muted)); }
+.badge {
+  font-style: normal;
+  font-size: var(--fs-4);
+  font-weight: 500;
+  color: var(--on-tone);
+  background: var(--tone, var(--amber));
+  border-radius: var(--radius-pill);
+  padding: 0 6px;
+}
+
+button {
+  font: inherit;
+  font-size: var(--fs-3);
+  color: var(--ink);
+  background: var(--bg-muted);
+  border: var(--stroke-hairline) solid var(--line);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--muted); }
+button:disabled { opacity: var(--disabled-opacity); cursor: default; }
+button:disabled:hover { border-color: var(--line); }
+button[aria-pressed="true"] { background: var(--tone, var(--ink)); border-color: var(--tone, var(--ink)); color: var(--on-tone); }
+button[data-icon] { display: inline-flex; align-items: center; justify-content: center; flex: none; width: calc(1.5em + 10px); height: calc(1.5em + 10px); padding: 0; }
+[data-icon] svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: var(--stroke-line); stroke-linecap: round; stroke-linejoin: round; }
+[data-icon] svg * { vector-effect: non-scaling-stroke; }
+:focus-visible { outline: var(--stroke-focus) solid var(--ink); outline-offset: var(--stroke-focus-offset); }
+
+.seg { display: inline-flex; background: var(--bg-muted); border: var(--stroke-hairline) solid var(--line); border-radius: var(--radius-pill); padding: 2px; }
+.seg button { border: none; background: transparent; color: var(--muted); padding: 3px 12px; }
+.seg button[aria-selected="true"], .seg button[aria-pressed="true"] { background: var(--ink); color: var(--on-tone); font-weight: 500; }
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track { height: 4px; border-radius: var(--radius-pill); background: var(--line); }
+input[type="range"]::-moz-range-track { height: 4px; border-radius: var(--radius-pill); background: var(--line); }
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: var(--radius-pill);
+  background: var(--tone, var(--ink));
+  border: 2px solid var(--bg-soft);
+}
+input[type="range"]::-moz-range-thumb { width: 10px; height: 10px; border-radius: var(--radius-pill); background: var(--tone, var(--ink)); border: 2px solid var(--bg-soft); }
+input[type="range"]:focus-visible { border-radius: var(--radius-focus); }
+
+canvas { display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* base.css:end */
+
+body { min-height: 260px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.top { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; }
+.tag {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border: var(--stroke-hairline) dashed var(--line);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-4);
+  color: var(--muted);
+}
+.tag::before { content: ""; width: 6px; height: 6px; border-radius: var(--radius-pill); background: var(--muted); }
+.stage { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.take { margin: 0; font-size: var(--fs-3); color: var(--ink); }
+.take span { margin-right: 6px; font-size: var(--fs-4); color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: var(--fs-4); color: var(--muted); }
+.chips li { display: inline-flex; align-items: center; gap: 5px; }
+</style>
+</head>
+<body>
+<header class="top"><h1 id="title"></h1><span class="tag">佔位圖 · 製作中</span></header>
+<main class="stage"><canvas id="ghost"></canvas></main>
+<footer class="foot"><p class="take"><span>這張圖要講</span><b id="take-text"></b></p><ul id="chips" class="chips" aria-label="概念與顏色"></ul></footer>
+<script>
+// base.js:begin
+const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const theme = (() => {
+  const query = window.matchMedia("(prefers-color-scheme: dark)");
+  let fixed = false;
+  const set = (t) => {
+    if (document.documentElement.dataset.theme === t) return;
+    document.documentElement.dataset.theme = t;
+    document.dispatchEvent(new Event("themechange"));
+  };
+  set(query.matches ? "dark" : "light");
+  query.addEventListener("change", (e) => { if (!fixed) set(e.matches ? "dark" : "light"); });
+  window.addEventListener("message", (e) => {
+    const d = e.data;
+    if (e.source !== window.parent || !d || d.type !== "theme" || (d.theme !== "light" && d.theme !== "dark")) return;
+    fixed = true;
+    set(d.theme);
+  });
+  return () => document.documentElement.dataset.theme;
+})();
+
+function token(name) {
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+}
+
+function stroke(role) {
+  return parseFloat(token(`--stroke-${role}`));
+}
+
+function fitCanvas(canvas) {
+  const r = canvas.getBoundingClientRect();
+  if (r.width === 0 || r.height === 0) return null;
+  const dpr = window.devicePixelRatio || 1;
+  const pw = Math.round(r.width * dpr), ph = Math.round(r.height * dpr);
+  if (canvas.width !== pw || canvas.height !== ph) {
+    canvas.width = pw;
+    canvas.height = ph;
+  }
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return { ctx, w: r.width, h: r.height };
+}
+
+function onRedraw(fn) {
+  let queued = false;
+  const run = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; fn(); });
+  };
+  new ResizeObserver(run).observe(document.body);
+  document.addEventListener("themechange", run);
+  if (document.fonts) document.fonts.ready.then(run);
+}
+
+const ICONS = {
+  play: '<path d="M5.5 3.5v9l7-4.5z"/>',
+  pause: '<path d="M5.5 3.5v9M10.5 3.5v9"/>',
+  prev: '<path d="M10 3.5 5.5 8l4.5 4.5"/>',
+  next: '<path d="M6 3.5 10.5 8 6 12.5"/>',
+  reset: '<path d="M3.5 8a4.5 4.5 0 1 0 1.5-3.4"/><path d="M4.5 2.5v2.5H7"/>',
+  sound: '<path d="M2.5 6v4h2.5l3.5 3V3L5 6z"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.5a6 6 0 0 1 0 9"/>',
+  mute: '<path d="M2.5 6v4h2.5l3.5 3V3L5 6z"/><path d="M10.5 5.5l4 5M14.5 5.5l-4 5"/>',
+};
+
+function icon(el, name, label) {
+  el.dataset.icon = name;
+  el.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">${ICONS[name]}</svg>`;
+  if (label) el.setAttribute("aria-label", label);
+}
+
+document.querySelectorAll("[data-icon]").forEach((el) => icon(el, el.dataset.icon));
+
+function animate(frame, { playing = !REDUCED, onChange = () => {}, button = null } = {}) {
+  let visible = true, last = 0, id = 0, t = 0;
+  const tick = (now) => {
+    const dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
+    last = now;
+    t += dt;
+    frame(dt, t);
+    id = requestAnimationFrame(tick);
+  };
+  const sync = () => {
+    const run = ctl.playing && visible && !document.hidden;
+    if (run && !id) { last = 0; id = requestAnimationFrame(tick); }
+    if (!run && id) { cancelAnimationFrame(id); id = 0; }
+  };
+  const show = () => { if (button) icon(button, ctl.playing ? "pause" : "play", ctl.playing ? "暫停" : "播放"); };
+  const ctl = {
+    playing,
+    play() { ctl.playing = true; sync(); show(); onChange(true); },
+    pause() { ctl.playing = false; sync(); show(); onChange(false); },
+    toggle() { ctl.playing ? ctl.pause() : ctl.play(); },
+  };
+  if (button) button.addEventListener("click", () => ctl.toggle());
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; sync(); }).observe(document.body);
+  document.addEventListener("visibilitychange", sync);
+  show();
+  sync();
+  return ctl;
+}
+// base.js:end
+
+const D = Object.assign({ title: "互動圖", takeaway: "", concepts: [] }, window.DIAGRAM || {});
+if (!D.concepts.length) D.concepts = [["", "blue"], ["", "violet"]];
+D.concepts = D.concepts.slice(0, 4);
+
+function applyConcepts() {
+  const light = theme() === "light";
+  D.concepts.forEach(([, a, b], i) => {
+    document.documentElement.style.setProperty(`--k${i}`, b ? (light ? b : a) : `var(--${a})`);
+  });
+}
+applyConcepts();
+document.addEventListener("themechange", applyConcepts);
+
+document.title = D.title + " (佔位圖)";
+document.getElementById("title").textContent = D.title;
+document.getElementById("take-text").textContent = D.takeaway || "(結論句待補)";
+const chips = document.getElementById("chips");
+D.concepts.forEach(([name], i) => {
+  if (!name) return;
+  const li = document.createElement("li");
+  li.innerHTML = `<i class="dot" style="--tone: var(--k${i})"></i>`;
+  li.append(name);
+  chips.append(li);
+});
+
+const cv = document.getElementById("ghost");
+cv.setAttribute("aria-label", "佔位圖：正式的圖還在製作");
+
+const PAD = 14;
+const TAU = Math.PI * 2;
+let clock = REDUCED ? 23 : 0;
+
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const hash = (i, k) => { const s = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return s - Math.floor(s); };
+
+function palette() {
+  return { tones: D.concepts.map((_, i) => token(`--k${i}`)), line: token("--line") };
+}
+
+function grid(w, h) {
+  const step = w < 480 ? 46 : 58;
+  const cols = Math.max(2, Math.floor((w - PAD * 2) / step)), rows = Math.max(2, Math.floor((h - PAD * 2) / step));
+  const gx = (w - cols * step) / 2, gy = (h - rows * step) / 2;
+  const xs = Array.from({ length: cols + 1 }, (_, i) => gx + i * step);
+  const ys = Array.from({ length: rows + 1 }, (_, i) => gy + i * step);
+  return { step, xs, ys };
+}
+
+function runners(G, w, h) {
+  const out = [];
+  const count = Math.min(8, Math.max(4, G.ys.length + G.xs.length - 2));
+  const nh = Math.ceil(count / 2), nv = Math.floor(count / 2);
+  const pick = (arr, k, n) => arr[Math.min(arr.length - 1, Math.floor(((k + 0.5) / n) * arr.length))];
+  for (let i = 0; i < count; i++) {
+    const horiz = i % 2 === 0, k = Math.floor(i / 2);
+    const lane = horiz ? pick(G.ys, k, nh) : pick(G.xs, k, nv);
+    const len = horiz ? w : h;
+    const speed = (12 + 12 * hash(i, 2)) * (i % 4 < 2 ? 1 : -1);
+    out.push({ horiz, lane, len, speed, offset: hash(i, 4) * len, tone: i % D.concepts.length });
+  }
+  return out;
+}
+
+function render() {
+  const c = fitCanvas(cv);
+  if (!c) return;
+  const { ctx, w, h } = c;
+  const P = palette();
+  const G = grid(w, h);
+  ctx.clearRect(0, 0, w, h);
+
+  ctx.strokeStyle = P.line;
+  ctx.lineWidth = stroke('hairline');
+  ctx.globalAlpha = 0.55;
+  ctx.beginPath();
+  G.xs.forEach((x) => { ctx.moveTo(x, G.ys[0]); ctx.lineTo(x, G.ys[G.ys.length - 1]); });
+  G.ys.forEach((y) => { ctx.moveTo(G.xs[0], y); ctx.lineTo(G.xs[G.xs.length - 1], y); });
+  ctx.stroke();
+
+  const glow = new Map();
+  runners(G, w, h).forEach((r) => {
+    const span = r.len + 120;
+    const s = (((r.offset + r.speed * clock) % span) + span) % span - 60;
+    const edge = clamp(Math.min(s, r.len - s) / 60);
+    const dir = Math.sign(r.speed);
+    const px = r.horiz ? s : r.lane, py = r.horiz ? r.lane : s;
+    const tail = 34;
+    const tx = r.horiz ? s - dir * tail : r.lane, ty = r.horiz ? r.lane : s - dir * tail;
+    const g = ctx.createLinearGradient(tx, ty, px, py);
+    g.addColorStop(0, "rgba(0,0,0,0)");
+    g.addColorStop(1, P.tones[r.tone]);
+    ctx.globalAlpha = 0.5 * edge;
+    ctx.strokeStyle = g;
+    ctx.lineWidth = stroke('line');
+    ctx.beginPath();
+    ctx.moveTo(tx, ty);
+    ctx.lineTo(px, py);
+    ctx.stroke();
+    ctx.fillStyle = P.tones[r.tone];
+    ctx.globalAlpha = 0.7 * edge;
+    ctx.beginPath();
+    ctx.arc(px, py, 1.8, 0, TAU);
+    ctx.fill();
+    (r.horiz ? G.xs : G.ys).forEach((v, k) => {
+      const d = Math.abs(v - s);
+      if (d > 18) return;
+      const key = r.horiz ? `${k},${G.ys.indexOf(r.lane)}` : `${G.xs.indexOf(r.lane)},${k}`;
+      const a = (1 - d / 18) * edge;
+      if (!glow.has(key) || glow.get(key).a < a) glow.set(key, { a, tone: r.tone, x: r.horiz ? v : r.lane, y: r.horiz ? r.lane : v });
+    });
+  });
+  glow.forEach(({ a, tone, x, y }) => {
+    ctx.fillStyle = P.tones[tone];
+    ctx.globalAlpha = 0.16 * a;
+    ctx.beginPath();
+    ctx.arc(x, y, 7, 0, TAU);
+    ctx.fill();
+    ctx.strokeStyle = P.tones[tone];
+    ctx.globalAlpha = 0.45 * a;
+    ctx.lineWidth = stroke('hairline');
+    ctx.beginPath();
+    ctx.moveTo(x - 5, y); ctx.lineTo(x + 5, y);
+    ctx.moveTo(x, y - 5); ctx.lineTo(x, y + 5);
+    ctx.stroke();
+  });
+  ctx.globalAlpha = 1;
+}
+
+animate((dt) => { clock += dt; render(); });
+onRedraw(render);
+</script>
+</body>
+</html>

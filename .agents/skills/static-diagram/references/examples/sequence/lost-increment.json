@@ -1,0 +1,54 @@
+{
+  "name": "lost-increment",
+  "topic": "kernel-sync",
+  "title": "兩顆 CPU 同時 counter++",
+  "subtitle": "counter 原本是 5",
+  "steps": 3,
+  "meanings": [
+    { "key": "race", "hue": "amber", "label": "沒有保護、互相蓋掉" }
+  ],
+  "participants": [
+    { "id": "cpu0", "label": "CPU 0" },
+    { "id": "mem", "label": "counter", "sub": "記憶體" },
+    { "id": "cpu1", "label": "CPU 1" }
+  ],
+  "events": [
+    { "activate": "cpu0" },
+    { "activate": "cpu1" },
+    {
+      "block": "par",
+      "label": "沒有鎖，兩顆 CPU 交錯",
+      "meaning": "race",
+      "events": [
+        { "row": [
+          { "from": "cpu0", "to": "mem", "label": "讀 counter" },
+          { "from": "cpu1", "to": "mem", "label": "讀 counter" }
+        ] },
+        { "row": [
+          { "from": "mem", "to": "cpu0", "label": "`5`", "kind": "return" },
+          { "from": "mem", "to": "cpu1", "label": "`5`", "kind": "return" }
+        ] },
+        { "row": [
+          { "note": "`reg = 5`", "over": "cpu0" },
+          { "note": "`reg = 5`", "over": "cpu1" }
+        ] },
+        { "step": 2, "row": [
+          { "from": "cpu0", "to": "cpu0", "label": "加 1" },
+          { "from": "cpu1", "to": "cpu1", "label": "加 1" }
+        ] },
+        { "step": 2, "row": [
+          { "note": "`reg = 6`", "over": "cpu0" },
+          { "note": "`reg = 6`", "over": "cpu1" }
+        ] },
+        { "step": 3, "row": [
+          { "from": "cpu0", "to": "mem", "label": "寫回 6" },
+          { "from": "cpu1", "to": "mem", "label": "寫回 6" }
+        ] }
+      ]
+    },
+    { "step": 3, "deactivate": "cpu0" },
+    { "step": 3, "deactivate": "cpu1" },
+    { "step": 3, "note": ["`counter = 6`", "應為 7"], "over": "mem", "meaning": "race" }
+  ],
+  "legend": { "active": "執行 counter++" }
+}

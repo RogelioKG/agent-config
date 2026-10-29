@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 461 704" width="461" height="704" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：kernel-sync)
+    沒有保護、互相蓋掉: amber / amber-soft
+    這一步新增: emerald 外圈 (外加在原本的框外)
+  </desc>
+  <rect x="1" y="1" width="459" height="702" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <defs>
+    <marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6578"/>
+    </marker>
+  </defs>
+  <text x="40.0" y="60.0" font-size="20" font-weight="700" fill="#0f172a">兩顆 CPU 同時 counter++</text>
+  <text x="299.0" y="60.0" font-size="13" font-weight="400" fill="#5b6578">counter 原本是 5</text>
+  <!-- 區塊框 -->
+  <rect x="40.13" y="166" width="380.74" height="342" rx="8" fill="none" stroke="#b25209" stroke-width="1.25"/>
+  <!-- 生命線 -->
+  <path d="M97.43 136 V607" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M217.43 136 V172.15" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M217.43 193.8 V607" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M337.43 136 V607" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="92.43" y="154" width="10" height="155" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="92.43" y="336" width="10" height="76" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="92.43" y="439" width="10" height="81" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="332.43" y="154" width="10" height="155" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="332.43" y="336" width="10" height="76" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="332.43" y="439" width="10" height="81" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <path d="M106.43 226 L213.43 226" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)"/>
+  <path d="M328.43 226 L221.43 226" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)"/>
+  <path d="M213.43 276 L106.43 276" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)" stroke-dasharray="4 3"/>
+  <path d="M221.43 276 L328.43 276" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)" stroke-dasharray="4 3"/>
+  <path d="M106.43 365 L132.43 365 L132.43 383 L106.43 383" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)"/>
+  <path d="M346.43 365 L372.43 365 L372.43 383 L346.43 383" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)"/>
+  <path d="M106.43 486 L213.43 486" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)"/>
+  <path d="M328.43 486 L221.43 486" fill="none" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)"/>
+  <rect x="56.13" y="306" width="82.6" height="33" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="296.13" y="306" width="82.6" height="33" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="56.13" y="409" width="82.6" height="33" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="296.13" y="409" width="82.6" height="33" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <rect x="160.53" y="532" width="113.8" height="51" rx="8" fill="#fffbeb" stroke="#b25209" stroke-width="1.25"/>
+  <rect x="157.5" y="529.0" width="119.8" height="57.0" rx="12" fill="none" stroke="#047857" stroke-width="1.75"/>
+  <rect x="46.13" y="172" width="34.3612" height="20" rx="4" fill="#b25209"/>
+  <text x="54.1" y="185.8" font-size="11" font-weight="600" fill="#ffffff">par</text>
+  <text x="159.9" y="219.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0f172a">讀 counter</text>
+  <text x="274.9" y="219.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0f172a">讀 counter</text>
+  <text x="159.9" y="269.0" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#0f172a">5</text>
+  <text x="274.9" y="269.0" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#0f172a">5</text>
+  <text x="97.4" y="326.4" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#0f172a">reg = 5</text>
+  <text x="337.4" y="326.4" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#0f172a">reg = 5</text>
+  <text x="140.4" y="378.6" font-size="13" font-weight="400" fill="#0f172a">加 1</text>
+  <text x="380.4" y="378.6" font-size="13" font-weight="400" fill="#0f172a">加 1</text>
+  <text x="97.4" y="429.4" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#0f172a">reg = 6</text>
+  <text x="337.4" y="429.4" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#0f172a">reg = 6</text>
+  <text x="159.9" y="479.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0f172a">寫回 6</text>
+  <text x="274.9" y="479.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0f172a">寫回 6</text>
+  <text x="108.4" y="186.6" font-size="13" font-weight="400" fill="#334155">沒有鎖，兩顆 CPU 交錯</text>
+  <text x="217.4" y="552.4" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#0f172a">counter = 6</text>
+  <text x="217.4" y="570.4" font-size="13" font-weight="400" text-anchor="middle" fill="#0f172a">應為 7</text>
+  <rect x="60.7192" y="84" width="73.4215" height="52" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="97.4" y="115.2" font-size="15" font-weight="600" text-anchor="middle" fill="#0f172a">CPU 0</text>
+  <rect x="173.738" y="84" width="87.385" height="52" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="217.4" y="106.0" font-size="15" font-weight="600" text-anchor="middle" fill="#0f172a">counter</text>
+  <text x="217.4" y="125.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5b6578">記憶體</text>
+  <rect x="300.719" y="84" width="73.4215" height="52" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="337.4" y="115.2" font-size="15" font-weight="600" text-anchor="middle" fill="#0f172a">CPU 1</text>
+  <!-- 圖例 -->
+  <rect x="40.5" y="633.5" width="9" height="9" rx="3" fill="none" stroke="#b25209" stroke-width="1.25"/>
+  <text x="56.0" y="642.0" font-size="13" font-weight="400" fill="#334155">沒有保護、互相蓋掉</text>
+  <path d="M193 638H215" stroke="#5b6578" stroke-width="1.4" marker-end="url(#ah-muted)"/>
+  <text x="221.0" y="642.0" font-size="13" font-weight="400" fill="#334155">呼叫</text>
+  <path d="M267 638H289" stroke="#5b6578" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah-muted)"/>
+  <text x="295.0" y="642.0" font-size="13" font-weight="400" fill="#334155">回傳</text>
+  <rect x="42" y="650" width="6" height="14" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="56.0" y="661.0" font-size="13" font-weight="400" fill="#334155">執行 counter++</text>
+  <rect x="170.08" y="653" width="8" height="8" rx="3" fill="none" stroke="#047857" stroke-width="1.75"/>
+  <text x="185.1" y="661.0" font-size="13" font-weight="400" fill="#334155">這一步新增</text>
+</svg>

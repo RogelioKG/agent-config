@@ -1,0 +1,114 @@
+{
+  "unit": "bit",
+  "topic": "x86 分段與位址轉換",
+  "cell": 22,
+  "pad_label": "reserved",
+  "meanings": [
+    {
+      "key": "selector",
+      "hue": "violet",
+      "label": "selector"
+    },
+    {
+      "key": "offset",
+      "hue": "violet",
+      "tone": "soft",
+      "label": "offset"
+    },
+    {
+      "key": "base",
+      "hue": "cyan",
+      "label": "base"
+    },
+    {
+      "key": "limit",
+      "hue": "cyan",
+      "tone": "soft",
+      "label": "limit (含決定單位的 G)"
+    }
+  ],
+  "name": "idt-entry",
+  "title": "IDT entry 怎麼切",
+  "subtitle": "IA-32e 的 interrupt / trap gate，16 bytes",
+  "types": {
+    "IDT entry": {
+      "size": 128,
+      "fields": [
+        {
+          "name": "offset[15:0]",
+          "offset": 0,
+          "size": 16,
+          "meaning": "offset"
+        },
+        {
+          "name": "selector",
+          "offset": 16,
+          "size": 16,
+          "meaning": "selector"
+        },
+        {
+          "name": "IST",
+          "offset": 32,
+          "size": 3
+        },
+        {
+          "pad": true,
+          "offset": 35,
+          "size": 5
+        },
+        {
+          "name": "type",
+          "offset": 40,
+          "size": 4
+        },
+        {
+          "name": "S",
+          "offset": 44,
+          "size": 1
+        },
+        {
+          "name": "DPL",
+          "offset": 45,
+          "size": 2
+        },
+        {
+          "name": "P",
+          "offset": 47,
+          "size": 1
+        },
+        {
+          "name": "offset[31:16]",
+          "offset": 48,
+          "size": 16,
+          "meaning": "offset"
+        },
+        {
+          "name": "offset[63:32]",
+          "offset": 64,
+          "size": 32,
+          "meaning": "offset"
+        },
+        {
+          "pad": true,
+          "offset": 96,
+          "size": 32
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "idt-entry",
+      "kind": "struct",
+      "type": "IDT entry",
+      "values": {
+        "S": "0"
+      }
+    }
+  ],
+  "layout": {
+    "main": [
+      "idt-entry"
+    ]
+  }
+}

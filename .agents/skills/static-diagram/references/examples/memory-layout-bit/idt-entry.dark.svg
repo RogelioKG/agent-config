@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 838 498" width="838" height="498" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：x86 分段與位址轉換)
+    selector: violet 欄位與指標 / violet-soft 沒有欄位的記憶體
+    offset: violet 欄位與指標 / violet-soft 沒有欄位的記憶體
+    base: cyan 欄位與指標 / cyan-soft 沒有欄位的記憶體
+    limit (含決定單位的 G): cyan 欄位與指標 / cyan-soft 沒有欄位的記憶體
+    padding: bg-deep (亮) / bg (暗)
+    這一步新增: emerald 外圈 (外加在原本的框外)
+    arrow: 指標欄位 → 它指向的結構
+    region: bg-muted 區域＝一個結構，左上角是型別名
+  </desc>
+  <rect x="1" y="1" width="836" height="496" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1"/>
+  <defs>
+    <marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+    <marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+  <text x="40.0" y="60.0" font-size="20" font-weight="700" fill="#e2e8f0">IDT entry 怎麼切</text>
+  <text x="215.4" y="60.0" font-size="13" font-weight="400" fill="#94a3b8">IA-32e 的 interrupt / trap gate，16 bytes</text>
+  
+  <!-- offset：每列左側 -->
+  <g font-size="11" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="end" fill="#94a3b8">
+    <text x="66.4" y="166">+0xc</text>
+    <text x="66.4" y="240">+0x8</text>
+    <text x="66.4" y="314">+0x4</text>
+    <text x="66.4" y="388">+0x0</text>
+  </g>
+  
+  <g id="idt-entry">
+  <rect x="74.4" y="84" width="724" height="336" rx="10" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+  <rect x="85.4" y="136" width="702" height="52" rx="3" fill="#020617"/>
+  <path d="M106.4 136v4M106.4 188v-4M128.4 136v4M128.4 188v-4M150.4 136v4M150.4 188v-4M172.4 136v4M172.4 188v-4M194.4 136v4M194.4 188v-4M216.4 136v4M216.4 188v-4M238.4 136v4M238.4 188v-4M260.4 136v4M260.4 188v-4M282.4 136v4M282.4 188v-4M304.4 136v4M304.4 188v-4M326.4 136v4M326.4 188v-4M348.4 136v4M348.4 188v-4M370.4 136v4M370.4 188v-4M392.4 136v4M392.4 188v-4M414.4 136v4M414.4 188v-4M436.4 136v4M436.4 188v-4M458.4 136v4M458.4 188v-4M480.4 136v4M480.4 188v-4M502.4 136v4M502.4 188v-4M524.4 136v4M524.4 188v-4M546.4 136v4M546.4 188v-4M568.4 136v4M568.4 188v-4M590.4 136v4M590.4 188v-4M612.4 136v4M612.4 188v-4M634.4 136v4M634.4 188v-4M656.4 136v4M656.4 188v-4M678.4 136v4M678.4 188v-4M700.4 136v4M700.4 188v-4M722.4 136v4M722.4 188v-4M744.4 136v4M744.4 188v-4M766.4 136v4M766.4 188v-4" stroke="#334155" stroke-width="1"/>
+  <g font-size="11" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#94a3b8">
+      <text x="95.4" y="131">127</text>
+      <text x="777.4" y="131">96</text>
+  </g>
+  <rect x="85.4" y="210" width="702" height="52" rx="3" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25"/>
+  <path d="M106.4 210v4M106.4 262v-4M128.4 210v4M128.4 262v-4M150.4 210v4M150.4 262v-4M172.4 210v4M172.4 262v-4M194.4 210v4M194.4 262v-4M216.4 210v4M216.4 262v-4M238.4 210v4M238.4 262v-4M260.4 210v4M260.4 262v-4M282.4 210v4M282.4 262v-4M304.4 210v4M304.4 262v-4M326.4 210v4M326.4 262v-4M348.4 210v4M348.4 262v-4M370.4 210v4M370.4 262v-4M392.4 210v4M392.4 262v-4M414.4 210v4M414.4 262v-4M436.4 210v4M436.4 262v-4M458.4 210v4M458.4 262v-4M480.4 210v4M480.4 262v-4M502.4 210v4M502.4 262v-4M524.4 210v4M524.4 262v-4M546.4 210v4M546.4 262v-4M568.4 210v4M568.4 262v-4M590.4 210v4M590.4 262v-4M612.4 210v4M612.4 262v-4M634.4 210v4M634.4 262v-4M656.4 210v4M656.4 262v-4M678.4 210v4M678.4 262v-4M700.4 210v4M700.4 262v-4M722.4 210v4M722.4 262v-4M744.4 210v4M744.4 262v-4M766.4 210v4M766.4 262v-4" stroke="#a78bfa" stroke-width="1"/>
+    <text x="436.4" y="240.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#e2e8f0">offset[63:32]</text>
+  <g font-size="11" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#94a3b8">
+      <text x="95.4" y="205">95</text>
+      <text x="777.4" y="205">64</text>
+  </g>
+  <rect x="85.4" y="284" width="350" height="52" rx="3" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25"/>
+  <path d="M106.4 284v4M106.4 336v-4M128.4 284v4M128.4 336v-4M150.4 284v4M150.4 336v-4M172.4 284v4M172.4 336v-4M194.4 284v4M194.4 336v-4M216.4 284v4M216.4 336v-4M238.4 284v4M238.4 336v-4M260.4 284v4M260.4 336v-4M282.4 284v4M282.4 336v-4M304.4 284v4M304.4 336v-4M326.4 284v4M326.4 336v-4M348.4 284v4M348.4 336v-4M370.4 284v4M370.4 336v-4M392.4 284v4M392.4 336v-4M414.4 284v4M414.4 336v-4" stroke="#a78bfa" stroke-width="1"/>
+    <text x="260.4" y="314.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#e2e8f0">offset[31:16]</text>
+  <rect x="437.4" y="284" width="20" height="52" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1.25"/>
+    <text x="447.4" y="314.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#cbd5e1">P</text>
+  <rect x="459.4" y="284" width="42" height="52" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1.25"/>
+  <path d="M480.4 284v4M480.4 336v-4" stroke="#334155" stroke-width="1"/>
+    <text x="480.4" y="314.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#cbd5e1">DPL</text>
+  <rect x="503.4" y="284" width="20" height="52" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1.25"/>
+    <text x="513.4" y="306.0" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#cbd5e1">S</text>
+    <text x="513.4" y="323.0" font-size="11" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#cbd5e1">0</text>
+  <rect x="525.4" y="284" width="86" height="52" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1.25"/>
+  <path d="M546.4 284v4M546.4 336v-4M568.4 284v4M568.4 336v-4M590.4 284v4M590.4 336v-4" stroke="#334155" stroke-width="1"/>
+    <text x="568.4" y="314.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#cbd5e1">type</text>
+  <rect x="613.4" y="284" width="108" height="52" rx="3" fill="#020617"/>
+  <path d="M634.4 284v4M634.4 336v-4M656.4 284v4M656.4 336v-4M678.4 284v4M678.4 336v-4M700.4 284v4M700.4 336v-4" stroke="#334155" stroke-width="1"/>
+  <rect x="723.4" y="284" width="64" height="52" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1.25"/>
+  <path d="M744.4 284v4M744.4 336v-4M766.4 284v4M766.4 336v-4" stroke="#334155" stroke-width="1"/>
+    <text x="755.4" y="314.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#cbd5e1">IST</text>
+  <g font-size="11" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#94a3b8">
+      <text x="95.4" y="279">63</text>
+      <text x="425.4" y="279">48</text>
+      <text x="447.4" y="279">47</text>
+      <text x="469.4" y="279">46</text>
+      <text x="491.4" y="279">45</text>
+      <text x="513.4" y="279">44</text>
+      <text x="535.4" y="279">43</text>
+      <text x="601.4" y="279">40</text>
+      <text x="623.4" y="279">39</text>
+      <text x="711.4" y="279">35</text>
+      <text x="733.4" y="279">34</text>
+      <text x="777.4" y="279">32</text>
+  </g>
+  <rect x="85.4" y="358" width="350" height="52" rx="3" fill="#a78bfa"/>
+  <path d="M106.4 358v4M106.4 410v-4M128.4 358v4M128.4 410v-4M150.4 358v4M150.4 410v-4M172.4 358v4M172.4 410v-4M194.4 358v4M194.4 410v-4M216.4 358v4M216.4 410v-4M238.4 358v4M238.4 410v-4M260.4 358v4M260.4 410v-4M282.4 358v4M282.4 410v-4M304.4 358v4M304.4 410v-4M326.4 358v4M326.4 410v-4M348.4 358v4M348.4 410v-4M370.4 358v4M370.4 410v-4M392.4 358v4M392.4 410v-4M414.4 358v4M414.4 410v-4" stroke="#020617" stroke-width="1"/>
+    <text x="260.4" y="388.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#020617">selector</text>
+  <rect x="437.4" y="358" width="350" height="52" rx="3" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25"/>
+  <path d="M458.4 358v4M458.4 410v-4M480.4 358v4M480.4 410v-4M502.4 358v4M502.4 410v-4M524.4 358v4M524.4 410v-4M546.4 358v4M546.4 410v-4M568.4 358v4M568.4 410v-4M590.4 358v4M590.4 410v-4M612.4 358v4M612.4 410v-4M634.4 358v4M634.4 410v-4M656.4 358v4M656.4 410v-4M678.4 358v4M678.4 410v-4M700.4 358v4M700.4 410v-4M722.4 358v4M722.4 410v-4M744.4 358v4M744.4 410v-4M766.4 358v4M766.4 410v-4" stroke="#a78bfa" stroke-width="1"/>
+    <text x="612.4" y="388.5" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#e2e8f0">offset[15:0]</text>
+  <g font-size="11" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" text-anchor="middle" fill="#94a3b8">
+      <text x="95.4" y="353">31</text>
+      <text x="425.4" y="353">16</text>
+      <text x="447.4" y="353">15</text>
+      <text x="777.4" y="353">0</text>
+  </g>
+    <text x="84.4" y="109.0" font-size="15" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#cbd5e1">IDT entry</text>
+  </g>
+  <!-- 圖例 -->
+  <rect x="40" y="446" width="10" height="10" rx="3" fill="#a78bfa"/>
+  <text x="56.0" y="455.0" font-size="13" font-weight="400" fill="#cbd5e1">selector</text>
+  <rect x="128.5" y="446.5" width="9" height="9" rx="3" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25"/>
+  <text x="144.0" y="455.0" font-size="13" font-weight="400" fill="#cbd5e1">offset</text>
+  <rect x="202.72" y="446.5" width="9" height="9" rx="3" fill="#020617" stroke="#334155" stroke-width="1"/>
+  <text x="218.2" y="455.0" font-size="13" font-weight="400" fill="#cbd5e1">reserved</text>
+</svg>

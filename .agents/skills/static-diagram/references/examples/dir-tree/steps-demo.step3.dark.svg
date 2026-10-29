@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 478 427" width="478" height="427" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：dir-tree 逐步測試)
+    原始碼: blue 目錄方塊 / blue-soft 檔案外框
+    產生物: violet 目錄方塊 / violet-soft 檔案外框
+    常改: pink 名稱後的圖示
+    不進 Git: 虛線外框、不填色 (框線用所屬類別的色調，中性時 muted)
+    shape-dir: 實色方塊＝目錄 (中性目錄加 line-strong 細框)
+    shape-file: 折角外框＝檔案
+    line-solid: line-strong 直幹與橫枝＝上下層
+    note: 右側一欄灰字＝附註
+    這一步新增: emerald 外圈 (外加在原本的框外)
+    淡化: 這一步用不到的項目
+  </desc>
+  <rect x="1" y="1" width="476" height="425" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1"/>
+  <text x="40.0" y="60.0" font-size="20" font-weight="700" fill="#e2e8f0">程式放在哪</text>
+  <text x="154.0" y="60.0" font-size="13" font-weight="400" fill="#94a3b8">加上測試</text>
+  <!-- 圖例 -->
+  <text x="40.0" y="95.0" font-size="13" font-weight="400" fill="#94a3b8">類別</text>
+  <rect x="78" y="86" width="10" height="10" rx="3" fill="#60a5fa"/>
+  <text x="94.0" y="95.0" font-size="13" font-weight="400" fill="#cbd5e1">原始碼</text>
+  <rect x="78" y="105" width="16" height="10" rx="3" fill="#94a3b8"/>
+  <text x="100.0" y="114.0" font-size="13" font-weight="400" fill="#cbd5e1">目錄</text>
+  <path d="M146.62 105.62H153.88L157.38 109.12V114.38H146.62Z" fill="none" stroke="#94a3b8" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M153.88 105.62V109.12H157.38" fill="none" stroke="#94a3b8" stroke-width="1.25" stroke-linejoin="round"/>
+  <text x="164.0" y="114.0" font-size="13" font-weight="400" fill="#cbd5e1">檔案</text>
+  <circle cx="215.5" cy="110" r="4" fill="#f472b6"/>
+  <text x="227.0" y="114.0" font-size="13" font-weight="400" fill="#cbd5e1">常改</text>
+  <rect x="274" y="106" width="8" height="8" rx="3" fill="none" stroke="#34d399" stroke-width="1.75"/>
+  <text x="289.0" y="114.0" font-size="13" font-weight="400" fill="#cbd5e1">這一步新增</text>
+  
+  <!-- 連線：直幹 + 橫枝 -->
+  <g stroke="#334155" stroke-width="1.4" fill="none">
+    <path d="M52 163V180"/>
+    <path d="M52 180H68"/>
+    <path d="M52 180V320"/>
+    <path d="M52 320H68"/>
+    <path d="M52 320V376"/>
+    <path d="M52 376H68"/>
+    <path d="M80 191V208"/>
+    <path d="M80 208H96"/>
+    <path d="M80 208V236"/>
+    <path d="M80 236H96"/>
+    <path d="M108 247V264"/>
+    <path d="M108 264H124"/>
+    <path d="M108 264V292"/>
+    <path d="M108 292H124"/>
+    <path d="M80 331V348"/>
+    <path d="M80 348H96"/>
+  </g>
+  
+  <!-- 項目 -->
+  <g id="tree">
+  <rect x="40.5" y="141.5" width="50.2" height="21" rx="4" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="50.0" y="156.6" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#e2e8f0">app/</text>
+  <rect x="68" y="169" width="51.2" height="22" rx="4" fill="#60a5fa"/>
+    <text x="78.0" y="184.6" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#020617">src/</text>
+    <path d="M96.62 197.62H167.97L173.97 203.62V218.38H96.62Z" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M167.97 197.62V203.62H173.97" fill="none" stroke="#60a5fa" stroke-width="1.25" stroke-linejoin="round"/>
+    <text x="106.0" y="212.6" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#e2e8f0">main.py</text>
+    <circle cx="188.1" cy="208" r="4" fill="#f472b6"/>
+    <text x="230.0" y="212.6" font-size="13" font-weight="400" fill="#94a3b8">進入點</text>
+  <rect x="96" y="225" width="59" height="22" rx="4" fill="#60a5fa"/>
+    <text x="106.0" y="240.6" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#020617">util/</text>
+    <path d="M124.62 253.62H180.38L186.38 259.62V274.38H124.62Z" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M180.38 253.62V259.62H186.38" fill="none" stroke="#60a5fa" stroke-width="1.25" stroke-linejoin="round"/>
+    <text x="134.0" y="268.6" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#e2e8f0">io.py</text>
+    <text x="130.0" y="296.6" font-size="13" font-weight="400" fill="#94a3b8">… 6 個模組</text>
+  <rect x="68" y="309" width="66.8" height="22" rx="4" fill="#60a5fa"/>
+    <text x="78.0" y="324.6" font-size="13" font-weight="600" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#020617">tests/</text>
+  <rect x="65.0" y="306.0" width="72.8" height="28.0" rx="8" fill="none" stroke="#34d399" stroke-width="1.75"/>
+    <path d="M96.62 337.62H191.38L197.38 343.62V358.38H96.62Z" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M191.38 337.62V343.62H197.38" fill="none" stroke="#60a5fa" stroke-width="1.25" stroke-linejoin="round"/>
+    <text x="106.0" y="352.6" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#e2e8f0">test_io.py</text>
+  <rect x="93.0" y="334.0" width="108.0" height="28.0" rx="8" fill="none" stroke="#34d399" stroke-width="1.75"/>
+    <path d="M68.62 365.62H155.57L161.57 371.62V386.38H68.62Z" fill="#020617" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M155.57 365.62V371.62H161.57" fill="none" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+    <text x="78.0" y="380.6" font-size="13" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace, 'Noto Sans TC'" fill="#e2e8f0">README.md</text>
+  </g>
+</svg>
