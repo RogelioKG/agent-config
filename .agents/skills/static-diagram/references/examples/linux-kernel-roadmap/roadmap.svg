@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1872" width="900" height="1872" font-family="'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei','PingFang TC',sans-serif">
+  <desc>palette (色彩登記，主題：Linux Kernel Roadmap)
+    Foundations: #8b95a7 outline / #353a42 fill
+    Toolbox: #f28fad outline / #493943 fill
+    Control Flow: #f2b84b outline / #494130 fill
+    Concurrency: #a78bfa outline / #3a3853 fill
+    Memory: #60a5fa outline / #2c3d53 fill
+    Processes: #34d399 outline / #23463f fill
+    I/O: #f7826b outline / #4a3636 fill
+    arrow-solid: prerequisite → next topic
+    junction-dot: several prerequisites feeding several topics
+  </desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b7480"/>
+    </marker>
+  </defs>
+
+  <!-- 卡片與標題 -->
+  <rect x="1" y="1" width="898" height="1870" rx="14" fill="#1f2329" stroke="#343a44"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#ece8de">Linux Kernel Roadmap</text>
+  <text x="40" y="70" font-size="13" fill="#98a0ab">Arrows point to the next topic · topics in the same row can be learned in any order</text>
+
+  <!-- 依賴箭頭：前置 → 後續 (先畫，節點蓋在上面) -->
+  <g fill="none" stroke="#6b7480" stroke-width="1.4">
+    <path d="M497 142 C486 155 472 170 460 183 L454 190" marker-end="url(#ah)"/>  <!-- C Language → OS Concepts -->
+    <path d="M537 142 C549 155 563 170 575 184 L581 190" marker-end="url(#ah)"/>  <!-- C Language → x86-64 Assembly -->
+    <path d="M434 236 C434 248 434 262 434 275 L434 284" marker-end="url(#ah)"/>  <!-- OS Concepts → Linux API -->
+    <path d="M601 236 C601 270 601 332 601 369 L601 378" marker-end="url(#ah)"/>  <!-- x86-64 Assembly → x86-64 Architecture -->
+    <path d="M434 330 C434 342 434 356 434 369 L434 378" marker-end="url(#ah)"/>  <!-- Linux API → Kernel Build -->
+    <path d="M443 424 C447 436 453 451 458 464 L461 472" marker-end="url(#ah)"/>  <!-- Kernel Build → Kernel Modules -->
+    <path d="M599 424 C595 464 583 548 554 612 C544 633 525 654 519 660"/>  <!-- x86-64 Architecture → junction -->
+    <path d="M470 518 C470 530 470 544 470 557 L470 566" marker-end="url(#ah)"/>  <!-- Kernel Modules → Kernel Idioms -->
+    <path d="M485 612 C496 630 511 653 516 660"/>  <!-- Kernel Idioms → junction -->
+    <path d="M514 665 C498 669 418 692 353 711 L345 713" marker-end="url(#ah)"/>  <!-- junction → Atomics -->
+    <path d="M515 665 C509 671 486 691 466 708 L460 713" marker-end="url(#ah)"/>  <!-- junction → Hardware IRQs -->
+    <path d="M519 665 C525 671 548 691 568 708 L575 713" marker-end="url(#ah)"/>  <!-- junction → System Calls -->
+    <path d="M520 665 C536 669 624 693 693 712 L701 714" marker-end="url(#ah)"/>  <!-- junction → Exceptions -->
+    <path d="M296 760 C313 773 334 789 351 803 L358 807" marker-end="url(#ah)"/>  <!-- Atomics → Spinlocks -->
+    <path d="M423 760 C416 772 409 787 402 800 L398 807" marker-end="url(#ah)"/>  <!-- Hardware IRQs → Spinlocks -->
+    <path d="M601 760 C601 772 601 786 601 799 L601 807" marker-end="url(#ah)"/>  <!-- System Calls → ftrace -->
+    <path d="M563 760 C546 772 528 788 517 808 C492 853 503 872 503 924 C503 924 503 924 503 1114 C503 1169 502 1232 501 1269 L501 1277" marker-end="url(#ah)"/>  <!-- System Calls → Process Creation -->
+    <path d="M780 760 C782 795 785 865 785 924 C785 924 785 924 785 1302 C785 1354 785 1371 761 1418 C753 1433 741 1448 729 1459 L723 1465" marker-end="url(#ah)"/>  <!-- Exceptions → Page Faults -->
+    <path d="M387 854 C387 866 387 880 387 893 L387 901" marker-end="url(#ah)"/>  <!-- Spinlocks → Page Allocator -->
+    <path d="M601 854 C601 866 601 880 601 893 L601 901" marker-end="url(#ah)"/>  <!-- ftrace → eBPF -->
+    <path d="M384 948 C383 960 381 974 380 987 L379 995" marker-end="url(#ah)"/>  <!-- Page Allocator → Slab Allocator -->
+    <path d="M418 948 C465 983 556 1048 607 1085 L613 1090" marker-end="url(#ah)"/>  <!-- Page Allocator → Page Tables -->
+    <path d="M373 1042 C372 1054 370 1068 368 1081 L367 1089" marker-end="url(#ah)"/>  <!-- Slab Allocator → Context Switch -->
+    <path d="M358 1136 C355 1148 351 1162 348 1175 L346 1183" marker-end="url(#ah)"/>  <!-- Context Switch → Scheduler -->
+    <path d="M657 1136 C681 1179 733 1280 751 1372 C755 1392 758 1398 751 1418 C746 1433 736 1447 726 1459 L720 1466" marker-end="url(#ah)"/>  <!-- Page Tables → Page Faults -->
+    <path d="M292 1230 C264 1243 228 1260 198 1274 L191 1277" marker-end="url(#ah)"/>  <!-- Scheduler → Softirqs -->
+    <path d="M338 1230 C337 1242 336 1256 335 1269 L335 1277" marker-end="url(#ah)"/>  <!-- Scheduler → Sleeping Locks -->
+    <path d="M379 1230 C401 1243 430 1260 454 1273 L461 1277" marker-end="url(#ah)"/>  <!-- Scheduler → Process Creation -->
+    <path d="M137 1324 C134 1336 131 1350 128 1363 L126 1371" marker-end="url(#ah)"/>  <!-- Softirqs → Timers -->
+    <path d="M322 1324 C316 1336 308 1351 302 1364 L298 1371" marker-end="url(#ah)"/>  <!-- Sleeping Locks → RCU -->
+    <path d="M373 1324 C397 1337 427 1354 452 1367 L459 1371" marker-end="url(#ah)"/>  <!-- Sleeping Locks → Address Space -->
+    <path d="M500 1324 C500 1336 500 1350 500 1363 L500 1371" marker-end="url(#ah)"/>  <!-- Process Creation → Address Space -->
+    <path d="M540 1324 C564 1337 594 1354 619 1367 L626 1371" marker-end="url(#ah)"/>  <!-- Process Creation → Signals -->
+    <path d="M467 1324 C449 1337 427 1354 409 1372 C390 1390 390 1399 371 1418 C356 1433 338 1448 323 1460 L317 1465" marker-end="url(#ah)"/>  <!-- Process Creation → VFS -->
+    <path d="M460 1324 C443 1336 425 1352 416 1372 C402 1401 421 1435 439 1459 L444 1465" marker-end="url(#ah)"/>  <!-- Process Creation → Workqueues -->
+    <path d="M198 1417 C252 1431 323 1450 379 1465 L387 1467" marker-end="url(#ah)"/>  <!-- Timers → Workqueues -->
+    <path d="M120 1418 C120 1468 120 1589 120 1645 L120 1654" marker-end="url(#ah)"/>  <!-- Timers → Networking -->
+    <path d="M287 1418 C287 1430 287 1444 287 1457 L287 1465" marker-end="url(#ah)"/>  <!-- RCU → VFS -->
+    <path d="M548 1418 C576 1431 612 1448 642 1462 L649 1465" marker-end="url(#ah)"/>  <!-- Address Space → Page Faults -->
+    <path d="M309 1512 C321 1525 336 1540 349 1553 L354 1559" marker-end="url(#ah)"/>  <!-- VFS → Device Model -->
+    <path d="M355 1512 C396 1526 448 1543 490 1557 L498 1559" marker-end="url(#ah)"/>  <!-- VFS → Page Cache -->
+    <path d="M259 1512 C243 1525 223 1543 207 1560 C181 1587 156 1622 139 1646 L135 1653" marker-end="url(#ah)"/>  <!-- VFS → Networking -->
+    <path d="M279 1512 C266 1551 236 1633 204 1700 C197 1714 189 1728 182 1741 L178 1748" marker-end="url(#ah)"/>  <!-- VFS → cgroups -->
+    <path d="M287 1512 C287 1536 288 1573 292 1606 C299 1653 313 1707 322 1740 L324 1748" marker-end="url(#ah)"/>  <!-- VFS → Namespaces -->
+    <path d="M530 1512 C569 1526 619 1543 660 1557 L667 1559" marker-end="url(#ah)"/>  <!-- Workqueues → Block Layer -->
+    <path d="M468 1512 C470 1536 471 1575 460 1606 C454 1621 444 1635 435 1647 L429 1653" marker-end="url(#ah)"/>  <!-- Workqueues → Device Drivers -->
+    <path d="M665 1512 C647 1525 624 1541 605 1555 L598 1559" marker-end="url(#ah)"/>  <!-- Page Faults → Page Cache -->
+    <path d="M383 1606 C387 1618 392 1633 396 1646 L399 1653" marker-end="url(#ah)"/>  <!-- Device Model → Device Drivers -->
+    <path d="M575 1606 C579 1618 585 1633 590 1646 L593 1653" marker-end="url(#ah)"/>  <!-- Page Cache → Disk Filesystems -->
+    <path d="M701 1606 C683 1619 660 1635 641 1649 L634 1653" marker-end="url(#ah)"/>  <!-- Block Layer → Disk Filesystems -->
+  </g>
+  <!-- 匯流點：x86-64 Architecture + Kernel Idioms 一起通往下一列 -->
+  <circle cx="517" cy="663" r="3.5" fill="#6b7480"/>
+
+  <!-- 節點外框：依類別分組，顏色見 desc -->
+  <g stroke-width="1.5">
+    <g fill="#353a42" stroke="#8b95a7">  <!-- Foundations -->
+      <rect x="439" y="96" width="156" height="46" rx="8"/>  <!-- C Language -->
+      <rect x="356" y="190" width="156" height="46" rx="8"/>  <!-- OS Concepts -->
+      <rect x="523" y="190" width="156" height="46" rx="8"/>  <!-- x86-64 Assembly -->
+      <rect x="356" y="284" width="156" height="46" rx="8"/>  <!-- Linux API -->
+      <rect x="523" y="378" width="156" height="46" rx="8"/>  <!-- x86-64 Architecture -->
+    </g>
+    <g fill="#493943" stroke="#f28fad">  <!-- Toolbox -->
+      <rect x="356" y="378" width="156" height="46" rx="8"/>  <!-- Kernel Build -->
+      <rect x="392" y="472" width="156" height="46" rx="8"/>  <!-- Kernel Modules -->
+      <rect x="392" y="566" width="156" height="46" rx="8"/>  <!-- Kernel Idioms -->
+      <rect x="523" y="808" width="156" height="46" rx="8"/>  <!-- ftrace -->
+      <rect x="523" y="902" width="156" height="46" rx="8"/>  <!-- eBPF -->
+    </g>
+    <g fill="#494130" stroke="#f2b84b">  <!-- Control Flow -->
+      <rect x="356" y="714" width="156" height="46" rx="8"/>  <!-- Hardware IRQs -->
+      <rect x="523" y="714" width="156" height="46" rx="8"/>  <!-- System Calls -->
+      <rect x="701" y="714" width="156" height="46" rx="8"/>  <!-- Exceptions -->
+      <rect x="65" y="1278" width="156" height="46" rx="8"/>  <!-- Softirqs -->
+      <rect x="42" y="1372" width="156" height="46" rx="8"/>  <!-- Timers -->
+      <rect x="387" y="1466" width="156" height="46" rx="8"/>  <!-- Workqueues -->
+    </g>
+    <g fill="#3a3853" stroke="#a78bfa">  <!-- Concurrency -->
+      <rect x="189" y="714" width="156" height="46" rx="8"/>  <!-- Atomics -->
+      <rect x="309" y="808" width="156" height="46" rx="8"/>  <!-- Spinlocks -->
+      <rect x="255" y="1278" width="156" height="46" rx="8"/>  <!-- Sleeping Locks -->
+      <rect x="209" y="1372" width="156" height="46" rx="8"/>  <!-- RCU -->
+    </g>
+    <g fill="#2c3d53" stroke="#60a5fa">  <!-- Memory -->
+      <rect x="309" y="902" width="156" height="46" rx="8"/>  <!-- Page Allocator -->
+      <rect x="298" y="996" width="156" height="46" rx="8"/>  <!-- Slab Allocator -->
+      <rect x="566" y="1090" width="156" height="46" rx="8"/>  <!-- Page Tables -->
+      <rect x="422" y="1372" width="156" height="46" rx="8"/>  <!-- Address Space -->
+      <rect x="619" y="1466" width="156" height="46" rx="8"/>  <!-- Page Faults -->
+    </g>
+    <g fill="#23463f" stroke="#34d399">  <!-- Processes -->
+      <rect x="286" y="1090" width="156" height="46" rx="8"/>  <!-- Context Switch -->
+      <rect x="262" y="1184" width="156" height="46" rx="8"/>  <!-- Scheduler -->
+      <rect x="422" y="1278" width="156" height="46" rx="8"/>  <!-- Process Creation -->
+      <rect x="589" y="1372" width="156" height="46" rx="8"/>  <!-- Signals -->
+      <rect x="86" y="1748" width="156" height="46" rx="8"/>  <!-- cgroups -->
+      <rect x="253" y="1748" width="156" height="46" rx="8"/>  <!-- Namespaces -->
+    </g>
+    <g fill="#4a3636" stroke="#f7826b">  <!-- I/O -->
+      <rect x="209" y="1466" width="156" height="46" rx="8"/>  <!-- VFS -->
+      <rect x="298" y="1560" width="156" height="46" rx="8"/>  <!-- Device Model -->
+      <rect x="488" y="1560" width="156" height="46" rx="8"/>  <!-- Page Cache -->
+      <rect x="655" y="1560" width="156" height="46" rx="8"/>  <!-- Block Layer -->
+      <rect x="42" y="1654" width="156" height="46" rx="8"/>  <!-- Networking -->
+      <rect x="328" y="1654" width="156" height="46" rx="8"/>  <!-- Device Drivers -->
+      <rect x="524" y="1654" width="156" height="46" rx="8"/>  <!-- Disk Filesystems -->
+    </g>
+  </g>
+
+  <!-- 節點文字：名稱、細項 (閱讀順序) -->
+  <g text-anchor="middle">
+    <g font-size="14" font-weight="700" fill="#ffffff">
+      <text x="517" y="116">C Language</text>
+      <text x="434" y="210">OS Concepts</text>
+      <text x="601" y="210">x86-64 Assembly</text>
+      <text x="434" y="304">Linux API</text>
+      <text x="434" y="398">Kernel Build</text>
+      <text x="601" y="398">x86-64 Architecture</text>
+      <text x="470" y="492">Kernel Modules</text>
+      <text x="470" y="586">Kernel Idioms</text>
+      <text x="267" y="734">Atomics</text>
+      <text x="434" y="734">Hardware IRQs</text>
+      <text x="601" y="734">System Calls</text>
+      <text x="779" y="734">Exceptions</text>
+      <text x="387" y="828">Spinlocks</text>
+      <text x="601" y="828">ftrace</text>
+      <text x="387" y="922">Page Allocator</text>
+      <text x="601" y="922">eBPF</text>
+      <text x="376" y="1016">Slab Allocator</text>
+      <text x="364" y="1110">Context Switch</text>
+      <text x="644" y="1110">Page Tables</text>
+      <text x="340" y="1204">Scheduler</text>
+      <text x="143" y="1298">Softirqs</text>
+      <text x="333" y="1298">Sleeping Locks</text>
+      <text x="500" y="1298">Process Creation</text>
+      <text x="120" y="1392">Timers</text>
+      <text x="287" y="1392">RCU</text>
+      <text x="500" y="1392">Address Space</text>
+      <text x="667" y="1392">Signals</text>
+      <text x="287" y="1486">VFS</text>
+      <text x="465" y="1486">Workqueues</text>
+      <text x="697" y="1486">Page Faults</text>
+      <text x="376" y="1580">Device Model</text>
+      <text x="566" y="1580">Page Cache</text>
+      <text x="733" y="1580">Block Layer</text>
+      <text x="120" y="1674">Networking</text>
+      <text x="406" y="1674">Device Drivers</text>
+      <text x="602" y="1674">Disk Filesystems</text>
+      <text x="164" y="1768">cgroups</text>
+      <text x="331" y="1768">Namespaces</text>
+    </g>
+    <g font-size="12" fill="#ffffff">
+      <text x="517" y="133">pointers · macros</text>
+      <text x="434" y="227">processes · VM</text>
+      <text x="601" y="227">registers · ABI</text>
+      <text x="434" y="321">fork · mmap · signals</text>
+      <text x="434" y="415">Kconfig · QEMU · gdb</text>
+      <text x="601" y="415">rings · paging · IDT</text>
+      <text x="470" y="509">Kbuild · printk</text>
+      <text x="470" y="603">list_head · rbtree</text>
+      <text x="267" y="751">atomic_t · barriers</text>
+      <text x="434" y="751">APIC · request_irq</text>
+      <text x="601" y="751">entry_64 · pt_regs</text>
+      <text x="779" y="751">IDT · #PF · #GP</text>
+      <text x="387" y="845">irqsave · preemption</text>
+      <text x="601" y="845">function_graph</text>
+      <text x="387" y="939">buddy · zones · GFP</text>
+      <text x="601" y="939">verifier · maps</text>
+      <text x="376" y="1033">kmalloc · SLUB</text>
+      <text x="364" y="1127">task_struct · current</text>
+      <text x="644" y="1127">pgd · pte · TLB</text>
+      <text x="340" y="1221">EEVDF · runqueues</text>
+      <text x="143" y="1315">tasklets · ksoftirqd</text>
+      <text x="333" y="1315">mutex · rwsem</text>
+      <text x="500" y="1315">clone · exec</text>
+      <text x="120" y="1409">jiffies · hrtimer</text>
+      <text x="287" y="1409">grace periods</text>
+      <text x="500" y="1409">mm_struct · VMAs</text>
+      <text x="667" y="1409">signal frame</text>
+      <text x="287" y="1503">inode · dentry · file</text>
+      <text x="465" y="1503">kworker threads</text>
+      <text x="697" y="1503">demand paging · COW</text>
+      <text x="376" y="1597">kobject · sysfs</text>
+      <text x="566" y="1597">address_space · folios</text>
+      <text x="733" y="1597">bio · blk-mq</text>
+      <text x="120" y="1691">sockets · sk_buff · TCP</text>
+      <text x="406" y="1691">char devices · DMA</text>
+      <text x="602" y="1691">ext4 · journaling</text>
+      <text x="164" y="1785">cpu · memory · io</text>
+      <text x="331" y="1785">pid · mount · user</text>
+    </g>
+  </g>
+
+  <!-- 圖例 -->
+  <g stroke-width="1.5">
+    <rect x="47" y="1828" width="14" height="14" rx="3" fill="#353a42" stroke="#8b95a7"/>
+    <rect x="159" y="1828" width="14" height="14" rx="3" fill="#493943" stroke="#f28fad"/>
+    <rect x="246" y="1828" width="14" height="14" rx="3" fill="#494130" stroke="#f2b84b"/>
+    <rect x="360" y="1828" width="14" height="14" rx="3" fill="#3a3853" stroke="#a78bfa"/>
+    <rect x="473" y="1828" width="14" height="14" rx="3" fill="#2c3d53" stroke="#60a5fa"/>
+    <rect x="561" y="1828" width="14" height="14" rx="3" fill="#23463f" stroke="#34d399"/>
+    <rect x="658" y="1828" width="14" height="14" rx="3" fill="#4a3636" stroke="#f7826b"/>
+  </g>
+  <circle cx="724" cy="1835" r="3.5" fill="#6b7480"/>  <!-- 圖例：匯流點 -->
+  <g font-size="12" fill="#c9ced6">
+    <text x="67" y="1839">Foundations</text>
+    <text x="179" y="1839">Toolbox</text>
+    <text x="266" y="1839">Control Flow</text>
+    <text x="380" y="1839">Concurrency</text>
+    <text x="493" y="1839">Memory</text>
+    <text x="581" y="1839">Processes</text>
+    <text x="678" y="1839">I/O</text>
+    <text x="737" y="1839">Shared prerequisites</text>
+  </g>
+</svg>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 564" width="900" height="564" font-family="'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei','PingFang TC',sans-serif">
+  <desc>palette (色彩登記，主題：磁碟分割)
+    boot-code: #56627a
+    分割資訊: #953d57 容器 / #b64d6c entry / #c97b92 細條與外框 / #e3a3b5 標籤與疊色
+    可格式化的分割槽: #2f7c73 主層 / #26645d 次層
+    不能格式化的容器: #d9a441 虛線框 / #e9c27a 標籤
+    定位: #b6cdf2 範圍最大 / #7ea6e6 中間 / #3f73cc 最精確
+    arrow-solid: 記錄了某處的位置
+    line-dashed: 放大
+    line-dotted: 位於
+    faded: 未使用
+    pattern-hatch: 備份
+  </desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#1f2329" stroke-width="3" stroke-opacity="0.45"/>
+    </pattern>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c9ced6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="562" rx="14" fill="#1f2329" stroke="#343a44"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#ece8de">GPT 磁碟配置</text>
+  <text x="178" y="44" font-size="13" fill="#98a0ab">假設 1 LBA = 512 bytes</text>
+
+  <!-- group labels -->
+  <g fill="none" stroke-width="1.5" stroke="#c97b92">
+    <path d="M157 98 v-6 h196 v6"/>
+    <path d="M627 98 v-6 h196 v6"/>
+  </g>
+  <text x="255" y="84" font-size="13" font-weight="700" fill="#e3a3b5" text-anchor="middle">Primary GPT</text>
+  <text x="490" y="84" font-size="13" fill="#98a0ab" text-anchor="middle">實際資料</text>
+  <text x="725" y="84" font-size="13" font-weight="700" fill="#e3a3b5" text-anchor="middle">Secondary GPT (備份)</text>
+
+  <!-- main bar -->
+  <rect x="75" y="104" width="65" height="64" fill="#56627a"/>
+  <rect x="140" y="104" width="15" height="64" fill="#c97b92"/>
+  <rect x="155" y="104" width="80" height="64" fill="#953d57"/>
+  <rect x="235" y="104" width="120" height="64" fill="#b64d6c"/>
+  <rect x="355" y="104" width="95" height="64" fill="#2f7c73"/>
+  <rect x="450" y="104" width="90" height="64" fill="#2f7c73"/>
+  <rect x="540" y="104" width="85" height="64" fill="#2f7c73"/>
+  <rect x="625" y="104" width="120" height="64" fill="#b64d6c"/>
+  <rect x="745" y="104" width="80" height="64" fill="#953d57"/>
+  <rect x="625" y="104" width="200" height="64" fill="url(#hatch)"/>
+  <g stroke="#1f2329" stroke-width="2">
+    <line x1="155" y1="104" x2="155" y2="168"/><line x1="235" y1="104" x2="235" y2="168"/>
+    <line x1="355" y1="104" x2="355" y2="168"/><line x1="450" y1="104" x2="450" y2="168"/>
+    <line x1="540" y1="104" x2="540" y2="168"/><line x1="625" y1="104" x2="625" y2="168"/>
+    <line x1="745" y1="104" x2="745" y2="168"/>
+  </g>
+  <polyline points="594,100 584,114 598,128 584,142 598,156 588,172" fill="none" stroke="#1f2329" stroke-width="5"/>
+
+  <g text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">
+    <text x="108" y="132" font-size="11">Protective</text><text x="108" y="148" font-size="11">MBR</text>
+    <text x="195" y="132">GPT</text><text x="195" y="148">Header</text>
+    <text x="295" y="132">Partition</text><text x="295" y="148">Entries</text>
+    <text x="402" y="141" font-size="13">Partition 1</text>
+    <text x="495" y="141" font-size="13">Partition 2</text>
+    <text x="562" y="141" font-size="13">…</text>
+    <text x="685" y="132">Partition</text><text x="685" y="148">Entries</text>
+    <text x="785" y="132">GPT</text><text x="785" y="148">Header</text>
+  </g>
+
+  <!-- LBA labels -->
+  <g font-size="12" fill="#98a0ab" text-anchor="middle">
+    <text x="68" y="186" text-anchor="end">LBA</text>
+    <text x="115" y="186">0</text><text x="195" y="186">1</text>
+    <text x="295" y="186">2 ~ 33</text><text x="490" y="186">34 ~ -34</text>
+    <text x="685" y="186">-33 ~ -2</text><text x="785" y="186">-1</text>
+  </g>
+
+  <!-- header pointers -->
+  <g fill="none" stroke="#c9ced6" stroke-width="1.5">
+    <path d="M190 196 C190 254 785 254 785 198" marker-start="url(#ah)" marker-end="url(#ah)"/>
+    <path d="M200 196 C200 220 295 220 295 198" marker-end="url(#ah)"/>
+  </g>
+  <text x="310" y="214" font-size="11" fill="#c9ced6">entries 的位置與數量、CRC32</text>
+  <text x="328" y="260" font-size="12" fill="#c9ced6">兩份 header 互相記錄對方的位置</text>
+  <text x="517" y="260" font-size="12" fill="#98a0ab">CRC32 不符時改用另一份</text>
+
+  <!-- old tool view -->
+  <text x="75" y="314" font-size="12" fill="#98a0ab">同一顆磁碟，只懂 MBR 的工具看到的樣子</text>
+  <rect x="75" y="322" width="65" height="22" fill="#56627a"/>
+  <rect x="140" y="322" width="15" height="22" fill="#c97b92"/>
+  <rect x="155" y="322" width="670" height="22" fill="#3a404b"/>
+  <line x1="155" y1="322" x2="155" y2="344" stroke="#1f2329" stroke-width="2"/>
+  <text x="108" y="337" font-size="11" fill="#ffffff" text-anchor="middle">MBR</text>
+  <text x="490" y="338" font-size="12" fill="#ffffff" text-anchor="middle">type 0xEE</text>
+  <text x="155" y="362" font-size="12" fill="#98a0ab">一個涵蓋整顆磁碟的未知分割槽 → 不會去動它 (超過 2 TiB 時只標到 2 TiB)</text>
+
+  <!-- partition entry -->
+  <rect x="75" y="406" width="10" height="10" rx="2" fill="#b64d6c"/>
+  <text x="93" y="416" font-size="13" fill="#ece8de">Partition Entry</text>
+  <text x="191" y="416" font-size="12" fill="#98a0ab">每筆 128 bytes，每個 LBA 放 4 筆 → 128 筆剛好填滿 LBA 2 ~ 33</text>
+  <rect x="75" y="426" width="220" height="48" fill="#e3a3b5" fill-opacity="0.3"/>
+  <rect x="295" y="426" width="180" height="48" fill="#b64d6c"/>
+  <rect x="475" y="426" width="350" height="48" fill="#e3a3b5" fill-opacity="0.3"/>
+  <g stroke="#1f2329" stroke-width="2">
+    <line x1="185" y1="426" x2="185" y2="474"/><line x1="295" y1="426" x2="295" y2="474"/>
+    <line x1="385" y1="426" x2="385" y2="474"/><line x1="475" y1="426" x2="475" y2="474"/>
+    <line x1="565" y1="426" x2="565" y2="474"/>
+  </g>
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <text x="130" y="455">Type GUID</text><text x="240" y="455">Unique GUID</text>
+    <text x="340" y="455">First LBA</text><text x="430" y="455">Last LBA</text>
+    <text x="520" y="455">Attributes</text><text x="695" y="455">Name</text>
+  </g>
+  <g font-size="12" fill="#98a0ab" text-anchor="middle">
+    <text x="130" y="493">16 bytes</text><text x="240" y="493">16</text>
+    <text x="340" y="493">8</text><text x="430" y="493">8</text><text x="520" y="493">8</text>
+    <text x="695" y="493">72 (UTF-16，最多 36 字元)</text>
+  </g>
+  <path d="M297 502 v6 h176 v-6" fill="none" stroke="#e3a3b5" stroke-width="1.5"/>
+  <line x1="385" y1="508" x2="385" y2="514" stroke="#e3a3b5" stroke-width="1.5"/>
+  <text x="222" y="532" font-size="13" fill="#ece8de">各 64 bits → 單一分割槽上限 2<tspan dy="-6" font-size="9">64</tspan><tspan dy="6"> × 512 bytes = 8 ZiB</tspan></text>
+</svg>

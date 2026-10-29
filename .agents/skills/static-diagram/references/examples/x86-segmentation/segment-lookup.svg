@@ -1,0 +1,430 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1220" width="900" height="1220"
+     font-family="'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei','PingFang TC',sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozODg3MDg2YS05ZWI1LTQ1NWYtOWY2ZS00ODRmMmY2ODA4YjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBffIcBV6VVfOsyXCrqwXAgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphZjExZWZkZi02ZTM4LTQ0OTEtYjNkNS02YjRjYWVmNDdhZmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7oUh2bDWRxorwhQFy7O7eAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgglegTDe2q+NBKCchPXcjgsUF+FJLUNty0gRhvGbCUTwukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEZav8G3O715QZYmBInR2SUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCCCacg9UE1FnOgs6L6cYL5nmmcrE2Ng5DTKmwV7iECB12RuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBj7Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM4ODcwODZhLTllYjUtNDU1Zi05ZjZlLTQ4NGYyZjY4MDhiMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjM0NTlmYmYyLWZjZDEtNDdkNi1iOGNiLTQ5YTA3NTFkZGY2N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCV6BMN7ar40EoJyE9dyOCxQX4UktQ23LSBGG8ZsJRPC6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggEDjwtfKUyEOnEX6LaYRUr79zs9SpKeXsFvYFFtRe2EmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6qZpFKRCNPNgGsKq3eGPNFKrMmjTPgdi6yjulIeuj7N0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNuf70JycNXXvo66lkzYKcdEJK5/xcA7a1dxbgi2tbMekYR6uPnPD9ObACtfy7jUL2JxVON+w3hnGEmsjCa5yH4=</c2pa:manifest></metadata>
+  <desc>palette（色彩登記，主題：x86 分段與位址轉換）
+    原則：填色框內文字一律白色。主層亮（白字對比 ≥ 4.5、對深底 ≥ 3），次層暗（白字對比 ≥ 8、對深底 ≈ 1.8）；同層各色調的 OKLCH 明度與彩度一致。深底上的文字用同色調的淺色
+    logical address: #845fab 主（selector、index、LDTR.selector）/ #55426a 次（offset）；深底文字與線 #c1a6e3
+    base / limit（GDTR、LDTR、IDTR、descriptor 欄位、DS 的 hidden part）: #068074 base / #24564e limit（含決定其單位的 G）
+    descriptor（GDT / LDT / IDT 的 entry）: #4675a4 選中 / #344e69 未選中；深底文字 #9cc2ea
+    其他欄位（attributes、IST、reserved、其他記憶體）: #464c55
+    linear address（含 handler 位址）: #b5526d 填色 / #e8aab7 深底文字（位址標籤）
+    physical address: #3a72c3
+    paging（查 page table）: #9a6922 膠囊
+    region（半透明填色 + 外框 + 右下角標籤）: 屬於；kernel address space #b5526d（屬於 linear address space）、descriptor #4675a4（選中 entry 展開後的欄位）
+    pill-outline（灰框膠囊 + ✓）: 硬體檢查通過
+    gate（條紋橫桿 + 兩端立柱）: 每次存取前的硬體把關，橫桿上的檢查都 ✓ 才放行
+    line-dashed-thin（藍色細虛線，無箭頭）: 放大延伸線，從選中的 entry 連到展開區域
+    outline-box: 指令
+    brace: 範圍大小
+    arrow-solid: 指向 / 取出某個值
+    arrow-dotted: lldt 時（事先）發生，不在每次存取的路徑上
+    = : 值相等（串接、換算結果）
+  </desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c9ced6"/>
+    </marker>
+  </defs>
+
+  <!-- card -->
+  <rect x="1" y="1" width="898" height="1218" rx="14" fill="#1f2329" stroke="#343a44"/>
+
+  <!-- title -->
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#ece8de">segment lookup</text>
+
+  <!-- logical address: selector + offset -->
+  <g fill="none" stroke="#c1a6e3" stroke-width="1.5">
+    <path d="M93 144 v5 h310 v-5"/>
+    <path d="M413 144 v5 h22 v-5"/>
+    <path d="M445 144 v5 h46 v-5"/>
+  </g>
+  <g fill="#845fab">
+    <rect x="92" y="104" width="312" height="34"/>
+    <rect x="412" y="104" width="24" height="34"/>
+    <rect x="444" y="104" width="48" height="34"/>
+  </g>
+  <rect x="520" y="104" width="180" height="34" rx="4" fill="#55426a"/>
+  <g stroke="#1f2329" stroke-width="1.5">
+    <line x1="116" y1="104" x2="116" y2="138"/>
+    <line x1="140" y1="104" x2="140" y2="138"/>
+    <line x1="164" y1="104" x2="164" y2="138"/>
+    <line x1="188" y1="104" x2="188" y2="138"/>
+    <line x1="212" y1="104" x2="212" y2="138"/>
+    <line x1="236" y1="104" x2="236" y2="138"/>
+    <line x1="260" y1="104" x2="260" y2="138"/>
+    <line x1="284" y1="104" x2="284" y2="138"/>
+    <line x1="308" y1="104" x2="308" y2="138"/>
+    <line x1="332" y1="104" x2="332" y2="138"/>
+    <line x1="356" y1="104" x2="356" y2="138"/>
+    <line x1="380" y1="104" x2="380" y2="138"/>
+    <line x1="468" y1="104" x2="468" y2="138"/>
+  </g>
+  <g font-size="12" text-anchor="end" fill="#98a0ab">
+    <text x="82" y="117">logical</text>
+    <text x="82" y="133">address</text>
+  </g>
+  <text x="92" y="80" font-size="14" font-weight="700" fill="#c1a6e3">selector</text>
+  <text x="155.3" y="80" font-size="12" fill="#98a0ab">loaded into DS by mov ds, ax</text>
+  <g font-size="15" text-anchor="middle" fill="#ffffff">
+    <text x="104" y="127">0</text>
+    <text x="128" y="127">0</text>
+    <text x="152" y="127">0</text>
+    <text x="176" y="127">0</text>
+    <text x="200" y="127">0</text>
+    <text x="224" y="127">0</text>
+    <text x="248" y="127">0</text>
+    <text x="272" y="127">0</text>
+    <text x="296" y="127">0</text>
+    <text x="320" y="127">0</text>
+    <text x="344" y="127">0</text>
+    <text x="392" y="127">0</text>
+    <text x="456" y="127">0</text>
+    <text x="480" y="127">0</text>
+  </g>
+  <text x="368" y="127" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+  <text x="424" y="126" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">0/1</text>
+  <g font-size="11" text-anchor="middle" fill="#98a0ab">
+    <text x="104" y="98">15</text>
+    <text x="392" y="98">3</text>
+    <text x="424" y="98">2</text>
+    <text x="456" y="98">1</text>
+    <text x="480" y="98">0</text>
+    <text x="248" y="184">13 bit</text>
+    <text x="424" y="184">1 bit</text>
+    <text x="468" y="184">2 bit</text>
+    <text x="610" y="156">32 bit</text>
+  </g>
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#ece8de">
+    <text x="248" y="168">index = 2</text>
+    <text x="424" y="168">TI</text>
+    <text x="468" y="168">RPL = 0</text>
+  </g>
+  <text x="530" y="126" font-size="12" fill="#ffffff">offset</text>
+  <text x="690" y="126" font-size="14" font-weight="700" text-anchor="end" fill="#ffffff">00001234h</text>
+
+  <!-- GDTR / LDTR -->
+  <path d="M580 260 v-4 h249 v4" fill="none" stroke="#98a0ab" stroke-width="1.2"/>
+  <path d="M424 192 V206 M368.3 206 H480.7" fill="none" stroke="#c9ced6" stroke-width="1.6"/>
+  <g fill="none" stroke="#c9ced6" stroke-width="1.6" marker-end="url(#ah)">
+    <path d="M368.3 206 V275"/>
+    <path d="M480.7 206 V275"/>
+  </g>
+  <g fill="#068074">
+    <rect x="146" y="272" width="128" height="34"/>
+    <rect x="574" y="272" width="128" height="34"/>
+  </g>
+  <g fill="#24564e">
+    <rect x="274" y="272" width="64" height="34"/>
+    <rect x="702" y="272" width="128" height="34"/>
+  </g>
+  <rect x="510" y="272" width="64" height="34" fill="#845fab"/>
+  <g stroke="#1f2329" stroke-width="2">
+    <line x1="274" y1="272" x2="274" y2="306"/>
+    <line x1="574" y1="272" x2="574" y2="306"/>
+    <line x1="702" y1="272" x2="702" y2="306"/>
+  </g>
+  <text x="348" y="294" font-size="15" font-weight="700" fill="#ece8de">GDTR</text>
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <text x="210" y="294">00001000h</text>
+    <text x="306" y="294">0017h</text>
+    <text x="542" y="294">0008h</text>
+    <text x="638" y="294">00002000h</text>
+    <text x="766" y="294">00000017h</text>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#98a0ab">
+    <text x="210" y="324">base · 32 bit</text>
+    <text x="306" y="324">limit · 16 bit</text>
+    <text x="542" y="324">selector · 16 bit</text>
+    <text x="638" y="324">base · 32 bit</text>
+    <text x="766" y="324">limit · 32 bit</text>
+    <text x="702" y="248">hidden = cache of GDT[1], filled when LDTR is loaded</text>
+  </g>
+  <g font-size="11" fill="#98a0ab">
+    <text x="148" y="266">47</text>
+    <text x="276" y="266">15</text>
+    <text x="512" y="266">15</text>
+  </g>
+  <g font-size="11" text-anchor="end" fill="#98a0ab">
+    <text x="272" y="266">16</text>
+    <text x="336" y="266">0</text>
+    <text x="572" y="266">0</text>
+  </g>
+  <text x="500" y="294" font-size="15" font-weight="700" text-anchor="end" fill="#ece8de">LDTR</text>
+  <text x="360.3" y="238" font-size="12" text-anchor="end" fill="#c9ced6">TI = 0</text>
+  <text x="488.7" y="238" font-size="12" fill="#c9ced6">TI = 1</text>
+
+  <!-- GDT / LDT in kernel address space -->
+  <rect x="40" y="344" width="830" height="176" rx="10" fill="#b5526d" fill-opacity="0.07" stroke="#b5526d" stroke-opacity="0.5" stroke-width="1.2"/>
+  <g fill="none" stroke="#c9ced6" stroke-width="1.6" marker-end="url(#ah)">
+    <path d="M210 332 V386"/>
+    <path d="M638 332 V386"/>
+  </g>
+  <g fill="none" stroke="#c1a6e3" stroke-width="1.5">
+    <path d="M139 391 h-6 V457 h6"/>
+    <path d="M567 391 h-6 V457 h6"/>
+  </g>
+  <path d="M542 332 V360 H410 V441 H358.6" fill="none" stroke="#98a0ab" stroke-width="1.5" stroke-dasharray="1.5 4" stroke-linecap="round" marker-end="url(#ah)"/>
+  <path d="M210 492 V548 H638 V492" fill="none" stroke="#c9ced6" stroke-width="1.6"/>
+  <g fill="#344e69">
+    <rect x="145" y="390" width="130" height="34"/>
+    <rect x="145" y="424" width="130" height="34"/>
+    <rect x="573" y="390" width="130" height="34"/>
+    <rect x="573" y="424" width="130" height="34"/>
+  </g>
+  <g fill="#4675a4">
+    <rect x="145" y="458" width="130" height="34"/>
+    <rect x="573" y="458" width="130" height="34"/>
+  </g>
+  <g stroke="#1f2329" stroke-width="2">
+    <line x1="145" y1="424" x2="275" y2="424"/>
+    <line x1="145" y1="458" x2="275" y2="458"/>
+    <line x1="573" y1="424" x2="703" y2="424"/>
+    <line x1="573" y1="458" x2="703" y2="458"/>
+  </g>
+  <text x="860" y="512" font-size="11" text-anchor="end" fill="#e8aab7">kernel address space</text>
+  <g font-size="15" font-weight="700" fill="#ece8de">
+    <text x="145" y="380">GDT</text>
+    <text x="573" y="380">LDT</text>
+  </g>
+  <g font-size="11" fill="#ffffff">
+    <text x="155" y="412">0</text>
+    <text x="155" y="446">1</text>
+    <text x="583" y="412">0</text>
+    <text x="583" y="446">1</text>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#ffffff">
+    <text x="216" y="412">null</text>
+    <text x="216" y="446">LDT descriptor</text>
+    <text x="644" y="412">descriptor</text>
+    <text x="644" y="446">descriptor</text>
+  </g>
+  <g font-size="13" fill="#e8aab7">
+    <text x="287" y="412">00001000h</text>
+    <text x="287" y="446">00001008h</text>
+    <text x="715" y="412">00002000h</text>
+    <text x="715" y="446">00002008h</text>
+  </g>
+  <g font-size="11" font-weight="700" fill="#ffffff">
+    <text x="155" y="480">2</text>
+    <text x="583" y="480">2</text>
+  </g>
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <text x="216" y="480">descriptor</text>
+    <text x="644" y="480">descriptor</text>
+  </g>
+  <g font-size="13" font-weight="700" fill="#e8aab7">
+    <text x="287" y="480">00001010h</text>
+    <text x="715" y="480">00002010h</text>
+  </g>
+  <g font-size="12" font-weight="700" text-anchor="end" fill="#c1a6e3">
+    <text x="125" y="414">2 × 8 = 10h</text>
+    <text x="553" y="414">2 × 8 = 10h</text>
+  </g>
+  <g font-size="11" text-anchor="end" fill="#98a0ab">
+    <text x="125" y="430">+7 = 17h</text>
+    <text x="125" y="445">≤ limit 17h ✓</text>
+    <text x="553" y="430">+7 = 17h</text>
+    <text x="553" y="445">≤ limit 17h ✓</text>
+  </g>
+  <text x="418" y="377" font-size="11" fill="#98a0ab">lldt: index 1</text>
+
+  <!-- descriptor (8 bytes) -->
+  <rect x="40" y="602" width="830" height="184" rx="10" fill="#4675a4" fill-opacity="0.07" stroke="#4675a4" stroke-opacity="0.5" stroke-width="1.2"/>
+  <path d="M424 548 V601" fill="none" stroke="#c9ced6" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="598.5" y="573" width="58.3" height="22" rx="11" fill="#9a6922"/>
+  <g fill="#068074">
+    <rect x="92" y="624" width="192" height="46"/>
+    <rect x="668" y="624" width="192" height="46"/>
+    <rect x="92" y="714" width="384" height="46"/>
+  </g>
+  <g fill="#24564e">
+    <rect x="284" y="624" width="24" height="46"/>
+    <rect x="380" y="624" width="96" height="46"/>
+    <rect x="476" y="714" width="384" height="46"/>
+  </g>
+  <g fill="#464c55">
+    <rect x="308" y="624" width="24" height="46"/>
+    <rect x="332" y="624" width="24" height="46"/>
+    <rect x="356" y="624" width="24" height="46"/>
+    <rect x="476" y="624" width="24" height="46"/>
+    <rect x="500" y="624" width="48" height="46"/>
+    <rect x="548" y="624" width="24" height="46"/>
+    <rect x="572" y="624" width="96" height="46"/>
+  </g>
+  <g stroke="#1f2329" stroke-width="2">
+    <line x1="284" y1="624" x2="284" y2="670"/>
+    <line x1="308" y1="624" x2="308" y2="670"/>
+    <line x1="332" y1="624" x2="332" y2="670"/>
+    <line x1="356" y1="624" x2="356" y2="670"/>
+    <line x1="380" y1="624" x2="380" y2="670"/>
+    <line x1="476" y1="624" x2="476" y2="670"/>
+    <line x1="500" y1="624" x2="500" y2="670"/>
+    <line x1="548" y1="624" x2="548" y2="670"/>
+    <line x1="572" y1="624" x2="572" y2="670"/>
+    <line x1="668" y1="624" x2="668" y2="670"/>
+    <line x1="476" y1="714" x2="476" y2="760"/>
+  </g>
+  <text x="436" y="588" font-size="12" fill="#c9ced6">read descriptor (8 bytes) via</text>
+  <text x="607.5" y="588" font-size="12" font-weight="700" fill="#ffffff">paging</text>
+  <text x="860" y="778" font-size="11" text-anchor="end" fill="#9cc2ea">descriptor</text>
+  <g font-size="12" text-anchor="end" fill="#98a0ab">
+    <text x="82" y="652">+4</text>
+    <text x="82" y="742">+0</text>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#98a0ab">
+    <text x="104" y="618">63</text>
+    <text x="848" y="618">32</text>
+    <text x="296" y="686">4 KB</text>
+    <text x="524" y="686">ring 0</text>
+    <text x="620" y="686">data R/W</text>
+    <text x="104" y="708">31</text>
+    <text x="848" y="708">0</text>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#ffffff">
+    <text x="188" y="642">base[31:24]</text>
+    <text x="428" y="642">limit[19:16]</text>
+    <text x="524" y="642">DPL</text>
+    <text x="620" y="642">Type</text>
+    <text x="764" y="642">base[23:16]</text>
+    <text x="284" y="732">base[15:0]</text>
+    <text x="668" y="732">limit[15:0]</text>
+  </g>
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <text x="188" y="662">00h</text>
+    <text x="296" y="662">1</text>
+    <text x="320" y="662">1</text>
+    <text x="344" y="662">0</text>
+    <text x="368" y="662">0</text>
+    <text x="428" y="662">0h</text>
+    <text x="488" y="662">1</text>
+    <text x="524" y="662">00</text>
+    <text x="560" y="662">1</text>
+    <text x="620" y="662">0010</text>
+    <text x="764" y="662">40h</text>
+    <text x="284" y="752">0000h</text>
+    <text x="668" y="752">03FFh</text>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#ffffff">
+    <text x="296" y="642">G</text>
+    <text x="320" y="642">D/B</text>
+    <text x="344" y="642">L</text>
+    <text x="368" y="642">AVL</text>
+    <text x="488" y="642">P</text>
+    <text x="560" y="642">S</text>
+  </g>
+
+  <!-- DS: selector + descriptor cache -->
+  <path d="M208 816 v-4 h651 v4" fill="none" stroke="#98a0ab" stroke-width="1.2"/>
+  <g fill="none" stroke="#c9ced6" stroke-width="1.6" marker-end="url(#ah)">
+    <path d="M147 868 V938"/>
+    <path d="M312 868 V938"/>
+    <path d="M557 868 V938"/>
+    <path d="M776 868 V891"/>
+    <path d="M776 913 V938"/>
+  </g>
+  <g fill="#845fab">
+    <rect x="111" y="840" width="72" height="28"/>
+    <rect x="92" y="942" width="110" height="34"/>
+  </g>
+  <g fill="#068074">
+    <rect x="228" y="840" width="52" height="28"/>
+    <rect x="280" y="840" width="52" height="28"/>
+    <rect x="332" y="840" width="64" height="28"/>
+    <rect x="202" y="942" width="220" height="34"/>
+  </g>
+  <g fill="#24564e">
+    <rect x="499" y="840" width="52" height="28"/>
+    <rect x="551" y="840" width="64" height="28"/>
+    <rect x="422" y="942" width="270" height="34"/>
+  </g>
+  <g fill="#464c55">
+    <rect x="718" y="840" width="52" height="28"/>
+    <rect x="770" y="840" width="64" height="28"/>
+    <rect x="692" y="942" width="168" height="34"/>
+  </g>
+  <rect x="700" y="891" width="152.1" height="22" rx="11" fill="#1f2329" stroke="#98a0ab" stroke-width="1.2"/>
+  <g stroke="#1f2329" stroke-width="2">
+    <line x1="280" y1="840" x2="280" y2="868"/>
+    <line x1="332" y1="840" x2="332" y2="868"/>
+    <line x1="551" y1="840" x2="551" y2="868"/>
+    <line x1="770" y1="840" x2="770" y2="868"/>
+    <line x1="202" y1="942" x2="202" y2="976"/>
+    <line x1="422" y1="942" x2="422" y2="976"/>
+    <line x1="692" y1="942" x2="692" y2="976"/>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#98a0ab">
+    <text x="531" y="804">hidden = descriptor cache, filled when DS is loaded</text>
+    <text x="147" y="994">selector · 16 bit</text>
+    <text x="312" y="994">base · 32 bit</text>
+    <text x="557" y="994">limit · 32 bit</text>
+    <text x="776" y="994">attributes</text>
+  </g>
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <text x="147" y="859">0010h</text>
+    <text x="254" y="859">00</text>
+    <text x="306" y="859">40</text>
+    <text x="364" y="859">0000</text>
+    <text x="525" y="859">0</text>
+    <text x="583" y="859">03FF</text>
+    <text x="744" y="859">00</text>
+    <text x="802" y="859">0010</text>
+    <text x="147" y="964">0010h</text>
+    <text x="312" y="964">00400000h</text>
+    <text x="557" y="964">003FFFFFh</text>
+    <text x="776" y="964">DPL 0, data R/W</text>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#98a0ab">
+    <text x="147" y="834">selector</text>
+    <text x="254" y="834">[31:24]</text>
+    <text x="306" y="834">[23:16]</text>
+    <text x="364" y="834">[15:0]</text>
+    <text x="525" y="834">[19:16]</text>
+    <text x="583" y="834">[15:0]</text>
+    <text x="744" y="834">DPL</text>
+    <text x="802" y="834">Type</text>
+  </g>
+  <text x="567" y="898" font-size="11" fill="#98a0ab">G = 1</text>
+  <text x="567" y="914" font-size="13" fill="#c9ced6">× 1000h + FFFh</text>
+  <text x="710" y="906" font-size="12" fill="#ffffff">max(CPL, RPL) ≤ DPL ✓</text>
+  <text x="82" y="964" font-size="15" font-weight="700" text-anchor="end" fill="#ece8de">DS</text>
+
+  <!-- each access: gate checks, then base + offset -->
+  <line x1="40" y1="1026" x2="860" y2="1026" stroke="#343a44" stroke-width="1.2"/>
+  <line x1="246" y1="1112" x2="854" y2="1112" stroke="#98a0ab" stroke-width="5"/>
+  <line x1="246" y1="1112" x2="854" y2="1112" stroke="#5c6470" stroke-width="5" stroke-dasharray="12 12"/>
+  <g fill="none" stroke="#c9ced6" stroke-width="1.6" marker-end="url(#ah)">
+    <path d="M557 1002 V1099"/>
+    <path d="M776 1002 V1099"/>
+    <path d="M312 1002 V1146"/>
+  </g>
+  <g fill="#c9ced6">
+    <rect x="238" y="1095" width="8" height="34" rx="2"/>
+    <rect x="854" y="1095" width="8" height="34" rx="2"/>
+  </g>
+  <g fill="#1f2329" stroke="#98a0ab" stroke-width="1.2">
+    <rect x="463.1" y="1101" width="187.9" height="22" rx="11"/>
+    <rect x="712.3" y="1101" width="127.4" height="22" rx="11"/>
+  </g>
+  <rect x="262" y="1150" width="100" height="28" rx="6" fill="#068074"/>
+  <rect x="390" y="1150" width="100" height="28" rx="6" fill="#55426a"/>
+  <rect x="513" y="1150" width="110" height="28" rx="6" fill="#b5526d"/>
+  <text x="40" y="1048" font-size="12" font-weight="700" fill="#c9ced6">each access</text>
+  <text x="40" y="1066" font-size="12" fill="#c9ced6">mov [00001234h], eax</text>
+  <g font-size="12" fill="#ffffff">
+    <text x="473.1" y="1116">00001234h + 3 ≤ 003FFFFFh ✓</text>
+    <text x="722.3" y="1116">write → data R/W ✓</text>
+  </g>
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <text x="312" y="1169">00400000h</text>
+    <text x="440" y="1169">00001234h</text>
+    <text x="568" y="1169">00401234h</text>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#98a0ab">
+    <text x="312" y="1196">DS.base</text>
+    <text x="440" y="1196">offset</text>
+    <text x="568" y="1196">linear address</text>
+  </g>
+  <g font-size="16" font-weight="700" text-anchor="middle" fill="#c9ced6">
+    <text x="376" y="1169">+</text>
+    <text x="504" y="1169">=</text>
+  </g>
+</svg>

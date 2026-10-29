@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 354" width="900" height="354" font-family="'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei','PingFang TC',sans-serif">
+  <desc>palette (色彩登記，主題：磁碟分割)
+    boot-code: #56627a
+    分割資訊: #953d57 容器 / #b64d6c entry / #c97b92 細條與外框 / #e3a3b5 標籤與疊色
+    可格式化的分割槽: #2f7c73 主層 / #26645d 次層
+    不能格式化的容器: #d9a441 虛線框 / #e9c27a 標籤
+    定位: #b6cdf2 範圍最大 / #7ea6e6 中間 / #3f73cc 最精確
+    arrow-solid: 記錄了某處的位置
+    line-dashed: 放大
+    line-dotted: 位於
+    faded: 未使用
+    pattern-hatch: 備份
+  </desc>
+<rect x="1" y="1" width="898" height="352" rx="14" fill="#1f2329" stroke="#343a44"/>
+<text x="40" y="44" font-size="20" font-weight="700" fill="#ece8de">LBA 定址</text>
+<text x="40" y="70" font-size="13" fill="#98a0ab">假設每個 cylinder 有 2 個 head、每個 track 有 4 個 sector</text>
+<g font-size="14" fill="#98a0ab" text-anchor="end"><text x="88" y="153">S</text><text x="88" y="196">LBA</text></g>
+<text x="188.0" y="112" font-size="14" font-weight="700" fill="#7ea6e6" text-anchor="middle">C0 H0</text>
+<path d="M102 124 v-5 h172 v5" fill="none" stroke="#7ea6e6" stroke-width="1.5"/>
+<rect x="100" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="122.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">1</text>
+<text x="122.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">0</text>
+<rect x="144" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="166.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">2</text>
+<text x="166.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">1</text>
+<rect x="188" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="210.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">3</text>
+<text x="210.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">2</text>
+<rect x="232" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="254.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">4</text>
+<text x="254.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">3</text>
+<line x1="144" y1="130" x2="144" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="188" y1="130" x2="188" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="232" y1="130" x2="232" y2="166" stroke="#1f2329" stroke-width="2"/>
+<text x="380.0" y="112" font-size="14" font-weight="700" fill="#7ea6e6" text-anchor="middle">C0 H1</text>
+<path d="M294 124 v-5 h172 v5" fill="none" stroke="#7ea6e6" stroke-width="1.5"/>
+<rect x="292" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="314.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">1</text>
+<text x="314.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">4</text>
+<rect x="336" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="358.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">2</text>
+<text x="358.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">5</text>
+<rect x="380" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="402.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">3</text>
+<text x="402.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">6</text>
+<rect x="424" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="446.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">4</text>
+<text x="446.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">7</text>
+<line x1="336" y1="130" x2="336" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="380" y1="130" x2="380" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="424" y1="130" x2="424" y2="166" stroke="#1f2329" stroke-width="2"/>
+<text x="572.0" y="112" font-size="14" font-weight="700" fill="#7ea6e6" text-anchor="middle">C1 H0</text>
+<path d="M486 124 v-5 h172 v5" fill="none" stroke="#7ea6e6" stroke-width="1.5"/>
+<rect x="484" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="506.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">1</text>
+<text x="506.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">8</text>
+<rect x="528" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="550.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">2</text>
+<text x="550.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">9</text>
+<rect x="572" y="130" width="44" height="36" fill="#3f73cc"/>
+<text x="594.0" y="153" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="594.0" y="196" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<rect x="582" y="203" width="24" height="3" fill="#3f73cc"/>
+<text x="594" y="222" font-size="12" fill="#98a0ab" text-anchor="middle">選中：CHS (1, 0, 3)</text>
+<rect x="616" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="638.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">4</text>
+<text x="638.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">11</text>
+<line x1="528" y1="130" x2="528" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="572" y1="130" x2="572" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="616" y1="130" x2="616" y2="166" stroke="#1f2329" stroke-width="2"/>
+<text x="764.0" y="112" font-size="14" font-weight="700" fill="#7ea6e6" text-anchor="middle">C1 H1</text>
+<path d="M678 124 v-5 h172 v5" fill="none" stroke="#7ea6e6" stroke-width="1.5"/>
+<rect x="676" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="698.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">1</text>
+<text x="698.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">12</text>
+<rect x="720" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="742.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">2</text>
+<text x="742.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">13</text>
+<rect x="764" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="786.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">3</text>
+<text x="786.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">14</text>
+<rect x="808" y="130" width="44" height="36" fill="#3a404b"/>
+<text x="830.0" y="153" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">4</text>
+<text x="830.0" y="196" font-size="16" font-weight="700" fill="#ece8de" text-anchor="middle">15</text>
+<line x1="720" y1="130" x2="720" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="764" y1="130" x2="764" y2="166" stroke="#1f2329" stroke-width="2"/>
+<line x1="808" y1="130" x2="808" y2="166" stroke="#1f2329" stroke-width="2"/>
+<text x="40" y="284" font-size="16" font-weight="700" fill="#ece8de">LBA = (</text>
+<rect x="96" y="266" width="24" height="24" rx="4" fill="none" stroke="#b6cdf2" stroke-width="2"/>
+<text x="108" y="284" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
+<text x="129" y="284" font-size="16" font-weight="700" fill="#ece8de">× head 數 +</text>
+<rect x="229.5" y="266" width="24" height="24" rx="4" fill="none" stroke="#7ea6e6" stroke-width="2"/>
+<text x="241.5" y="284" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">H</text>
+<text x="256.5" y="284" font-size="16" font-weight="700" fill="#ece8de">) × 每 track sector 數 + (</text>
+<rect x="444" y="266" width="24" height="24" rx="4" fill="none" stroke="#3f73cc" stroke-width="2"/>
+<text x="456" y="284" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">S</text>
+<text x="477" y="284" font-size="16" font-weight="700" fill="#ece8de">− 1)</text>
+<text x="40" y="322" font-size="15" fill="#c9ced6">例：CHS (1, 0, 3) → (1 × 2 + 0) × 4 + (3 − 1) = <tspan font-weight="700" fill="#ffffff">10</tspan></text>
+</svg>

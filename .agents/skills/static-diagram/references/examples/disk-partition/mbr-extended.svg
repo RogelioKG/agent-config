@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei','PingFang TC',sans-serif">
+  <desc>palette (色彩登記，主題：磁碟分割)
+    boot-code: #56627a
+    分割資訊: #953d57 容器 / #b64d6c entry / #c97b92 細條與外框 / #e3a3b5 標籤與疊色
+    可格式化的分割槽: #2f7c73 主層 / #26645d 次層
+    不能格式化的容器: #d9a441 虛線框 / #e9c27a 標籤
+    定位: #b6cdf2 範圍最大 / #7ea6e6 中間 / #3f73cc 最精確
+    arrow-solid: 記錄了某處的位置
+    line-dashed: 放大
+    line-dotted: 位於
+    faded: 未使用
+    pattern-hatch: 備份
+  </desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c9ced6"/>
+    </marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c97b92"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="538" rx="14" fill="#1f2329" stroke="#343a44"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#ece8de">MBR 延伸分割範例</text>
+  <text x="222" y="44" font-size="13" fill="#98a0ab">以 cylinder 1 ~ 400 的磁碟為例</text>
+
+  <!-- partition table strip -->
+  <text x="40" y="82" font-size="12" fill="#98a0ab">Partition Table (在 sector 0 的 64 bytes 裡)</text>
+  <rect x="40" y="90" width="140" height="48" rx="4" fill="#c97b92" fill-opacity="0.18" stroke="#c97b92"/>
+  <rect x="52" y="99" width="12" height="12" rx="2" fill="#2f7c73"/>
+  <rect x="185" y="90" width="140" height="48" rx="4" fill="#c97b92" fill-opacity="0.18" stroke="#c97b92"/>
+  <rect x="197" y="99" width="12" height="12" rx="2" fill="none" stroke="#d9a441" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <rect x="330" y="90" width="140" height="48" rx="4" fill="none" stroke="#c97b92" stroke-opacity="0.5"/>
+  <rect x="475" y="90" width="140" height="48" rx="4" fill="none" stroke="#c97b92" stroke-opacity="0.5"/>
+  <g font-size="14" font-weight="700" fill="#ffffff">
+    <text x="72" y="110">P1</text>
+    <text x="217" y="110">P2</text>
+    <text x="342" y="110" fill="#98a0ab">P3</text>
+    <text x="487" y="110" fill="#98a0ab">P4</text>
+  </g>
+  <g font-size="12" fill="#ffffff">
+    <text x="72" y="129">1 ~ 100</text>
+    <text x="217" y="129">101 ~ 400</text>
+  </g>
+  <text x="330" y="154" font-size="12" fill="#98a0ab">P3、P4 未使用；sda3、sda4 編號仍保留</text>
+
+  <!-- legend -->
+  <g font-size="12" fill="#c9ced6">
+    <rect x="664" y="88" width="14" height="14" rx="2" fill="#56627a"/><text x="686" y="100">Boot Code</text>
+    <rect x="664" y="110" width="14" height="14" rx="2" fill="#c97b92"/><text x="686" y="122">分割資訊 (partition table / EBR)</text>
+    <rect x="664" y="132" width="14" height="14" rx="2" fill="#2f7c73"/><text x="686" y="144">Primary</text>
+    <rect x="664" y="154" width="14" height="14" rx="2" fill="#26645d"/><text x="686" y="166">Logical</text>
+    <rect x="664" y="176" width="14" height="14" rx="2" fill="none" stroke="#d9a441" stroke-width="1.5" stroke-dasharray="3 2"/><text x="686" y="188">Extended (容器)</text>
+    <line x1="665" y1="205" x2="679" y2="205" stroke="#98a0ab" stroke-width="1.5" stroke-dasharray="0 4" stroke-linecap="round"/><text x="686" y="210">位於</text>
+  </g>
+
+  <!-- MBR link -->
+  <line x1="47" y1="284" x2="47" y2="138" stroke="#98a0ab" stroke-width="1.5" stroke-dasharray="0 4" stroke-linecap="round"/>
+
+  <!-- pointers from table -->
+  <path d="M110 138 C110 220 142 220 142 280" fill="none" stroke="#c9ced6" stroke-width="1.5" marker-end="url(#ah)"/>
+  <path d="M255 138 C255 220 300 220 300 272" fill="none" stroke="#c9ced6" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <!-- extended container -->
+  <rect x="241" y="276" width="618" height="76" rx="6" fill="#d9a441" fill-opacity="0.08" stroke="#d9a441" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- disk bar -->
+  <rect x="54" y="284" width="191" height="60" fill="#2f7c73"/>
+  <rect x="40" y="284" width="9" height="60" fill="#56627a"/>
+  <rect x="49" y="284" width="5" height="60" fill="#c97b92"/>
+  <g fill="#26645d">
+    <rect x="245" y="284" width="122" height="60"/>
+    <rect x="367" y="284" width="122" height="60"/>
+    <rect x="489" y="284" width="122" height="60"/>
+    <rect x="611" y="284" width="122" height="60"/>
+    <rect x="733" y="284" width="122" height="60"/>
+  </g>
+  <g fill="#c97b92">
+    <rect x="245" y="284" width="8" height="60"/>
+    <rect x="367" y="284" width="8" height="60"/>
+    <rect x="489" y="284" width="8" height="60"/>
+    <rect x="611" y="284" width="8" height="60"/>
+    <rect x="733" y="284" width="8" height="60"/>
+  </g>
+  <g stroke="#1f2329" stroke-width="2">
+    <line x1="245" y1="284" x2="245" y2="344"/><line x1="367" y1="284" x2="367" y2="344"/>
+    <line x1="489" y1="284" x2="489" y2="344"/><line x1="611" y1="284" x2="611" y2="344"/>
+    <line x1="733" y1="284" x2="733" y2="344"/>
+  </g>
+  <g text-anchor="middle" fill="#ffffff">
+    <text x="146" y="319" font-size="15" font-weight="700">P1</text>
+    <g font-size="15" font-weight="700">
+      <text x="310.5" y="319">L1</text><text x="432.5" y="319">L2</text><text x="554.5" y="319">L3</text>
+      <text x="676.5" y="319">L4</text><text x="798.5" y="319">L5</text>
+    </g>
+  </g>
+
+  <g stroke="#1f2329" stroke-width="1.5">
+    <line x1="54" y1="284" x2="54" y2="344"/><line x1="253" y1="284" x2="253" y2="344"/>
+    <line x1="375" y1="284" x2="375" y2="344"/><line x1="497" y1="284" x2="497" y2="344"/>
+    <line x1="619" y1="284" x2="619" y2="344"/><line x1="741" y1="284" x2="741" y2="344"/>
+  </g>
+  <!-- EBR detail -->
+  <line x1="493" y1="284" x2="493" y2="262" stroke="#98a0ab" stroke-width="1.5" stroke-dasharray="0 4" stroke-linecap="round"/>
+  <rect x="380" y="186" width="260" height="76" rx="4" fill="#c97b92" fill-opacity="0.18" stroke="#c97b92"/>
+  <text x="392" y="206" font-size="12" font-weight="700" fill="#ffffff">EBR</text>
+  <rect x="392" y="215" width="236" height="20" fill="#e3a3b5" fill-opacity="0.3"/>
+  <rect x="392" y="237" width="236" height="20" fill="#e3a3b5" fill-opacity="0.3"/>
+  <text x="400" y="229" font-size="12" fill="#ffffff">1　這個 logical 的位置</text>
+  <text x="400" y="251" font-size="12" fill="#ffffff">2　下一個 EBR 的位置</text>
+
+  <!-- EBR chain -->
+  <g fill="none" stroke="#c9ced6" stroke-width="1.5" marker-end="url(#ah)">
+    <path d="M249 352 C249 384 371 384 371 356"/>
+    <path d="M371 352 C371 384 493 384 493 356"/>
+    <path d="M493 352 C493 384 615 384 615 356"/>
+    <path d="M615 352 C615 384 737 384 737 356"/>
+  </g>
+
+  <!-- device names -->
+  <g font-size="12" fill="#98a0ab" text-anchor="middle">
+    <text x="146" y="406">sda1</text>
+    <text x="310.5" y="406">sda5</text><text x="432.5" y="406">sda6</text><text x="554.5" y="406">sda7</text>
+    <text x="676.5" y="406">sda8</text><text x="798.5" y="406">sda9</text>
+  </g>
+  <text x="40" y="406" font-size="12" fill="#98a0ab">device</text>
+
+  <!-- cylinder ranges -->
+  <g font-size="12" fill="#98a0ab" text-anchor="middle">
+    <text x="142" y="426">1 ~ 100</text>
+    <text x="305.5" y="426">101 ~ 160</text><text x="427.5" y="426">161 ~ 220</text>
+    <text x="549.5" y="426">221 ~ 280</text><text x="671.5" y="426">281 ~ 340</text>
+    <text x="793.5" y="426">341 ~ 400</text>
+  </g>
+  <path d="M245 438 v6 h610 v-6" fill="none" stroke="#d9a441" stroke-width="1.5"/>
+  <line x1="549.5" y1="444" x2="549.5" y2="450" stroke="#d9a441" stroke-width="1.5"/>
+  <text x="462" y="470" font-size="13" fill="#e9c27a">P2 = sda2</text>
+  <text x="528.5" y="470" font-size="12" fill="#98a0ab">容器本身不能格式化</text>
+  <text x="40" y="426" font-size="12" fill="#98a0ab">cyl.</text>
+  <text x="40" y="508" font-size="12" fill="#98a0ab">EBR 的結構和 MBR 相同，只用前 2 筆；最後一個 EBR 的第 2 筆為空。</text>
+</svg>

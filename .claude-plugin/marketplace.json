@@ -1,0 +1,16 @@
+{
+  "name": "rogeliokg-skills",
+  "owner": {
+    "name": "RogelioKG"
+  },
+  "description": "Personal skills by RogelioKG, for installing on claude.ai",
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./.agents",
+      "description": "All skills in .agents/skills, both my own and upstream ones installed via skills.sh",
+      "version": "1.0.71",
+      "strict": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Kanagawa",
+  "base": "dark-ansi",
+  "overrides": {
+    "userMessageBackground": "#33333F",
+    "userMessageBackgroundHover": "#3A3A4C",
+    "bashMessageBackgroundColor": "#2A2A37"
+  }
+}

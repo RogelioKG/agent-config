@@ -1,0 +1,13 @@
+[project]
+name = "notion-kit"
+version = "0.3.0"
+description = "Personal Notion toolkit as an MCP stdio server: does what the official Notion MCP server cannot"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3,<3", "pydantic>=2"]
+
+[project.scripts]
+notion-kit = "notion_kit.server:main"
+
+[build-system]
+requires = ["uv_build>=0.8.0,<1"]
+build-backend = "uv_build"
