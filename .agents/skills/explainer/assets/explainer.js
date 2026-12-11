@@ -239,6 +239,9 @@ function run(cfg) {
   const trailHref = (i) => withTrail('../' + trail[i].p, trail.slice(0, i));
   const prereqHref = (href) => withTrail(href, trail.concat([{ t: cfg.title, p: selfPath }]));
   const indexHref = cfg.index === false ? null : '../index.html';
+  /* root settings from build_index.py (explainer.json): edit link prefix, site title */
+  const site = window.EX_SITE || {};
+  const indexTitle = site.title || 'All Topics';
   const pageFile = decodeURIComponent(location.pathname).split('/').pop();
   const listed = (window.EX_TREE || []).map((n) => Object.assign({}, n, { current: n.href === pageFile }));
   if (listed.length && !listed.some((n) => n.current)) console.warn('explainer: ' + pageFile + ' is not listed in _tree.js');
@@ -259,13 +262,12 @@ function run(cfg) {
     let d = tree[curIdx].d;
     crumbs.unshift(tree[curIdx]);
     for (let i = curIdx - 1; i >= 0 && d > 0; i--) if (tree[i].d < d) { crumbs.unshift(tree[i]); d = tree[i].d; }
-    if (indexHref) crumbs.unshift({ t: 'All Topics', href: indexHref });
+    if (indexHref) crumbs.unshift({ t: indexTitle, href: indexHref });
   }
   /* status: 'draft' | 'wip' | 'stale', or { kind, note } */
   const st = typeof cfg.status === 'string' ? { kind: cfg.status } : cfg.status || {};
   const status = STATUS[st.kind] ? Object.assign({ note: st.note ? String(st.note) : '' }, STATUS[st.kind]) : null;
   /* edit link: root prefix from build_index.py (explainer.json) + this page's <topic>/<page>.html */
-  const site = window.EX_SITE || {};
   const editHref = site.edit ? site.edit + selfPath.split('/').map(encodeURIComponent).join('/') : null;
   const surround = [];
   {
@@ -541,10 +543,10 @@ function run(cfg) {
   });
   app.component('ex-nav', {
     emits: ['pick'],
-    setup() { return { treeNodes, indexHref, hasTree: !!(window.EX_TREE && window.EX_TREE.length && tree.length > 1) }; },
+    setup() { return { treeNodes, indexHref, indexTitle, hasTree: !!(window.EX_TREE && window.EX_TREE.length && tree.length > 1) }; },
     template: `
 <div @click="$event.target.closest('a') && $emit('pick')">
-  <template v-if="indexHref"><a class="ex-nav-index" :href="indexHref"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>All Topics</a><div class="ex-nav-sep" aria-hidden="true"></div></template>
+  <template v-if="indexHref"><a class="ex-nav-index" :href="indexHref"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>{{ indexTitle }}</a><div class="ex-nav-sep" aria-hidden="true"></div></template>
   <template v-if="hasTree">
     <p class="ex-nav-h"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h4M3 12h4M3 19h4M10 5h11M14 12h7M14 19h7M7 5v14"/></svg>主題樹</p>
     <ex-tree-list :nodes="treeNodes"></ex-tree-list>

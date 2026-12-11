@@ -38,4 +38,4 @@
 | `data` | 內建圖的資料，格式見 `references/page/infographics.md` |
 | `components` | 互動元件 (Vue options API；只在動態圖模式使用)；用 Tailwind 與 token class (`bg-soft`、`border-line`、`text-muted`、`text-accent`、`text-cost`、`bg-f1-soft`、`text-f1`…) |
 
-頁首的「編輯此頁」按鈕不在頁面設定，由根目錄的 `explainer.json` 統一設定 (`references/forest.md`「編輯此頁」)。
+頁首的「編輯此頁」按鈕不在頁面設定，由根目錄的 `explainer.json` 統一設定 (`references/forest.md`「根目錄設定」)。

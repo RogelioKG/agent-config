@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+from html import escape
 import json
 import re
 import shutil
@@ -7,6 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 ASSETS = Path(__file__).resolve().parent.parent / 'assets'
+DEFAULT_TITLE = 'All Topics'
 PLACEHOLDER = '<script type="application/json" id="ex-index">[]</script>'
 
 
@@ -16,15 +18,20 @@ def site_of(root):
     if not f.exists():
         return {}
     conf = json.loads(f.read_text(encoding='utf-8'))
+    site = {}
+    title = str(conf.get('title') or '').strip()
+    if title:
+        site['title'] = title
     repo = str(conf.get('repo') or '').strip().rstrip('/').removesuffix('.git')
     if not repo:
-        return {}
+        return site
     if not re.match(r'https://github\.com/[^/]+/[^/]+$', repo):
         raise SystemExit(f'{f}: repo must look like https://github.com/<owner>/<repo>')
     branch = str(conf.get('branch') or 'main').strip('/')
     path = str(conf.get('path') or '').strip('/')
     prefix = '/'.join(quote(p) for p in (branch, path) if p)
-    return {'edit': f'{repo}/edit/{prefix}/'}
+    site['edit'] = f'{repo}/edit/{prefix}/'
+    return site
 
 
 def config_of(html):
@@ -65,7 +72,7 @@ def tree_of(folder):
 
 
 def main():
-    ap = argparse.ArgumentParser(description='同步共用外殼與 <根目錄>/explainer.json 的設定到 <根目錄>/_explainer/，並重產 <根目錄>/index.html：見 DESIGN.md「Index (All Topics)」')
+    ap = argparse.ArgumentParser(description='同步共用外殼與 <根目錄>/explainer.json 的設定到 <根目錄>/_explainer/，並重產 <根目錄>/index.html：見 DESIGN.md「Index」')
     ap.add_argument('root', help='explainer 根目錄')
     root = Path(ap.parse_args().root).resolve()
     shell = root / '_explainer'
@@ -108,8 +115,12 @@ def main():
     data = json.dumps(topics, ensure_ascii=False, indent=1).replace('</', '<\\/')
     out = (ASSETS / 'index.html').read_text(encoding='utf-8').replace(
         PLACEHOLDER, f'<script type="application/json" id="ex-index">{data}</script>')
+    if site.get('title'):
+        title = escape(site["title"])
+        for tag in ('title', 'h1'):
+            out = out.replace(f'<{tag}>{DEFAULT_TITLE}</{tag}>', f'<{tag}>{title}</{tag}>', 1)
     (root / 'index.html').write_text(out, encoding='utf-8')
-    print(f'{root}: shell synced, index.html lists {len(topics)} topics, edit link {site.get("edit", "off")}')
+    print(f'{root}: shell synced, index.html lists {len(topics)} topics, title {site.get("title", DEFAULT_TITLE)}, edit link {site.get("edit", "off")}')
 
 
 if __name__ == '__main__':

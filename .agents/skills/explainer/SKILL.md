@@ -9,7 +9,7 @@ description: "The user's 'science communicator' style for understanding an unfam
 
 ## 流程
 
-主對話做準備、檢查點、交付、狀態與編輯連結，其餘各步另開 agent 做，任務說明用各步指明的範本填空：寫頁、放佔位圖、補圖、修正、補頁都接續寫頁的同一個 agent，依序做、不並行；規劃另開唯讀的 agent，查核另開沒看過寫作過程的唯讀 agent。主對話只讀回報的結論，不讀頁面全文。無法另開 agent 時，主對話自己照各步的任務說明做；查核仍要在沒看過寫作過程的獨立 context 做，做不到時在回覆中說明這個限制。
+主對話做準備、檢查點、交付、狀態與根目錄設定，其餘各步另開 agent 做，任務說明用各步指明的範本填空：寫頁、放佔位圖、補圖、修正、補頁都接續寫頁的同一個 agent，依序做、不並行；規劃另開唯讀的 agent，查核另開沒看過寫作過程的唯讀 agent。主對話只讀回報的結論，不讀頁面全文。無法另開 agent 時，主對話自己照各步的任務說明做；查核仍要在沒看過寫作過程的獨立 context 做，做不到時在回覆中說明這個限制。
 
 1. **準備** (主對話)：只讀定範圍與角度需要的部分 (材料的目錄、摘要、關鍵段落)
 2. **檢查點** (主對話)：回覆以下五項後停下等確認
@@ -27,7 +27,7 @@ description: "The user's 'science communicator' style for understanding an unfam
 6. **查核** (另開的 agent)：使用者要求時才做。另開一個沒看過寫作過程的 agent，任務說明用 `references/review/brief.md`；回報檔交給寫頁的同一個 agent，照修正模式處理
 7. **卡關、深入** (寫頁的 agent)：使用者說哪裡不懂、哪題答錯、要深入什麼時，把原話交給寫頁的同一個 agent (接續不了就照 `references/page/brief.md` 另開)；它判斷不了缺什麼時會回報一個精準的問題，由主對話問使用者
 8. **狀態** (主對話)：使用者要求加、改、移除某頁的狀態 (草稿、施工中、可能過時) 時，直接改該頁設定的 `status` (格式見 `references/page/page-format.md`)；改完在背景用預設瀏覽器開啟頁面
-9. **編輯連結** (主對話)：使用者想讓讀者能直接改頁面時，問上游 repo 的網址與分支，照 `references/forest.md`「編輯此頁」寫 `explainer.json`，重跑 build_index.py
+9. **根目錄設定** (主對話)：使用者要改站名，或想讓讀者能直接改頁面 (先問上游 repo 的網址與分支) 時，照 `references/forest.md`「根目錄設定」寫 `explainer.json`，重跑 build_index.py
 
 ## 角度
 

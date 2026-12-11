@@ -317,7 +317,7 @@ slate 中性色為主體，emerald 與 amber 各管一件事，四個類別色�
 
 兩欄 Docus 版面，最寬 1520px、置中，左右 gutter 32px (640px 以下 16px)。header 固定在頂端，高 60px；左欄 sticky 在 header 下方。所有 `[id]` 有 84px 的 `scroll-margin-top`，跳轉時不會被 header 蓋住。
 
-- **1280px 以上**：左欄 232px (All Topics 連結、主題樹、本頁目錄)、內容欄 (最寬 880px，置中)；欄距 56px。header 的選單按鈕隱藏。
+- **1280px 以上**：左欄 232px (索引連結、主題樹、本頁目錄)、內容欄 (最寬 880px，置中)；欄距 56px。header 的選單按鈕隱藏。
 - **1280px 以下**：單欄，左欄收起，改由 header 的選單按鈕開下拉選單。
 - **640px 以下**：h3 以下小節的縮排從 1.5em 變 1em (引導線位置不變)。
 - **560px 以下**：頁首 meta 的 dt / dd 從兩欄 (6.5em + 1fr) 變成上下排列。
@@ -422,9 +422,9 @@ interactive-diagram 做的獨立頁面，放在 `<根目錄>/_diagram/interactiv
 - **答案**：canvas-soft 底、8px 圓角、內距 14px 16px、15.5px，以 `ex-rise` 出現。
 
 ### Navigation (header、左欄、下拉選單)
-- **Header**：60px、canvas 底、下方 hairline。左邊是麵包屑 (15px；第一項固定是「All Topics」，連到 `../index.html`；祖先 muted 連結，hover 變 ink；目前頁 600 ink，空間不夠時只有它以省略號截斷；分隔是 14px hairline-strong 的 chevron；640px 以下只留上一層與目前頁，上一層最寬 7em)，右邊一組圖示按鈕，間距 2px，依序是編輯此頁、全部收合 / 全部展開、亮暗切換。圖示按鈕 36px、8px 圓角、無框，muted icon，hover 變 ink 加 canvas-muted 底；icon 都是 inline SVG、stroke 2、18px；只有 icon，名稱寫在 `aria-label` 與 `title`。
+- **Header**：60px、canvas 底、下方 hairline。左邊是麵包屑 (15px；第一項是站名 (`_explainer/site.js` 的 `window.EX_SITE.title`，沒設定時是「All Topics」)，連到 `../index.html`；祖先 muted 連結，hover 變 ink；目前頁 600 ink，空間不夠時只有它以省略號截斷；分隔是 14px hairline-strong 的 chevron；640px 以下只留上一層與目前頁，上一層最寬 7em)，右邊一組圖示按鈕，間距 2px，依序是編輯此頁、全部收合 / 全部展開、亮暗切換。圖示按鈕 36px、8px 圓角、無框，muted icon，hover 變 ink 加 canvas-muted 底；icon 都是 inline SVG、stroke 2、18px；只有 icon，名稱寫在 `aria-label` 與 `title`。
 - **編輯此頁**：方框加筆的 icon，連到 GitHub 編輯本頁的網址，開新分頁；網址是根目錄設定的前綴 (`_explainer/site.js` 的 `window.EX_SITE.edit`，見「Index」) 接上 `<主題>/<頁面>.html`。沒有設定時不出現；索引頁沒有。
-- **All Topics**：左欄最上方，15px 的四格 icon 加「All Topics」，14px muted，hover ink 加 canvas-muted 底；下方一條 hairline 分隔線。
+- **索引連結**：左欄最上方，15px 的四格 icon 加站名 (同麵包屑第一項)，14px muted，hover ink 加 canvas-muted 底；下方一條 hairline 分隔線。
 - **區塊小標**：左欄分成兩個區塊，各有一個 12.5px 600 muted 的小標，前面 14px icon：「主題樹」(樹狀 icon) 與「本頁進度」(清單 icon)；兩個區塊之間一條 hairline 分隔線。沒有 `_tree.js` 的頁面只有「本頁進度」。
 - **主題樹**：巢狀清單，項目 14.5px、6px 圓角、ink-secondary，前面一個 15px icon：寫好的節點是文件 icon (muted)，目前節點是文件 icon (emerald) 加 600 ink 文字，未展開的節點是虛線圓圈 (hairline-strong) 加 muted 文字並以 `title` 寫「Not yet expanded」。子層左縮 17px，左側一條 hairline 導引線。
 - **本頁進度**：預設只列 h2；目前讀到的那一節 (目前小節是它或它底下的 h3) 才展開其下的 h3。每一項左側一條 2px 軌道；h2 14px、h3 13.5px (左縮到 26px)。還沒讀到：muted 文字、hairline 軌道；讀過：ink-secondary 文字、emerald-line 軌道；目前 h3 所屬的 h2：ink 文字；目前小節：emerald 600 文字、emerald-mark 軌道。收合區塊裡看不到的標題不算；捲到頁底時，最後一個已進入畫面的標題算目前小節。點擊會展開目標再捲過去。
@@ -450,10 +450,10 @@ interactive-diagram 做的獨立頁面，放在 `<根目錄>/_diagram/interactiv
 - 只在從前提連結進來時出現，放在頁面標題上方，下方 18px。不放文字小標：左邊是 15px 的返回 icon (muted)，接著一路走來的頁名 (14px muted 連結，hover ink 加底線)，以 14px hairline-strong chevron 分隔，最後是本頁 ink-secondary。
 - 路徑放在網址的 `trail` 參數 (`[{ t, p }]`，`p` 是 `主題資料夾/頁面.html`)，點路徑上的某一層時，會帶著那一層自己的路徑回去。
 
-### Index (All Topics)
-- `assets/index.html` 是樣板，`scripts/build_index.py <根目錄>` 把主題資料 (JSON) 填進去，寫到根目錄的 `index.html`。樹讀自主題資料夾的 `_tree.js` (`window.EX_TREE = [JSON]`)，節點有 `href` 且檔案存在才算已寫好。腳本同時把 `assets/explainer.js` 與 `explainer.css` 同步到根目錄的 `_explainer/`，並把根目錄的 `explainer.json` (格式見 `references/forest.md`「編輯此頁」) 轉成 `_explainer/site.js` (`window.EX_SITE = { edit: '<編輯網址的前綴>' }`，沒設定時是 `{}`)，外殼選擇性載入。
+### Index
+- `assets/index.html` 是樣板，`scripts/build_index.py <根目錄>` 把主題資料 (JSON) 填進去，寫到根目錄的 `index.html`。樹讀自主題資料夾的 `_tree.js` (`window.EX_TREE = [JSON]`)，節點有 `href` 且檔案存在才算已寫好。腳本同時把 `assets/explainer.js` 與 `explainer.css` 同步到根目錄的 `_explainer/`，並把根目錄的 `explainer.json` (格式見 `references/forest.md`「根目錄設定」) 轉成 `_explainer/site.js` (`window.EX_SITE = { title: '<站名>', edit: '<編輯網址的前綴>' }`，沒設定的項目省略，都沒有時是 `{}`)，外殼選擇性載入；有站名時也換掉樣板裡的標題。
 - 資料的來源：根目錄底下每個資料夾 (`_`、`.` 開頭的除外) 是一個主題，其中含 `explainer({` 的 `*.html` 是頁面；主題的根頁是 `<主題>/<主題>.html`，沒有就取檔名排序的第一頁；卡片的開頭一段取根頁內容裡第一個不是標題、`:::` 區塊、HTML、程式碼、清單或表格的段落 (最多 140 字)；「用到」取各頁 `explainer({...})` 設定裡 `href: '../<其他主題>/…'` 的前提連結。
-- 版面：沒有 header；內容最寬 1120px，上方 56px；標題「All Topics」36px 700，與亮暗切換同一列 (切換靠右)；下方一行 15.5px muted 的統計「N 個主題 · M 頁」，不寫介面說明；卡片以 `repeat(auto-fill, minmax(320px, 1fr))` 排列、間距 16px。
+- 版面：沒有 header；內容最寬 1120px，上方 56px；標題是站名 (沒設定時是「All Topics」)，36px 700，與亮暗切換同一列 (切換靠右)；下方一行 15.5px muted 的統計「N 個主題 · M 頁」，不寫介面說明；卡片以 `repeat(auto-fill, minmax(320px, 1fr))` 排列、間距 16px。
 - 卡片：hairline 框、12px 圓角、內距 20px 22px；主題名稱 19px 600 (連到主題的根頁)、根頁的開頭一段 (這頁要解決的問題，最多 3 行) 15px ink-secondary、這棵樹的其他頁面 (上方 hairline 分隔，14px，寫好的是 emerald 文件 icon 加 emerald 連結 (hover 底線)，未展開的是虛線圓圈加 muted，每深一層左縮 16px)、底部一列 13.5px muted 的頁數與「用到 / 被用到」(emerald 連結，跳到對應的卡片，被跳到的卡片框變 emerald-mark)。依最近修改時間排序。
 
 ### Motion 與 reduced-motion

@@ -1,6 +1,6 @@
 # 樹、前提頁與索引
 
-範圍大到要拆頁、開前提頁、刪除主題、設定「編輯此頁」時讀。
+範圍大到要拆頁、開前提頁、刪除主題、改根目錄設定 (站名、編輯此頁) 時讀。
 
 ## 兩種關係
 
@@ -12,7 +12,7 @@
 ```
 <根目錄>/
 ├ index.html  _explainer/       build_index.py 產生與同步，不手改
-├ explainer.json                選用：根目錄設定 (見「編輯此頁」)
+├ explainer.json                選用：根目錄設定 (見「根目錄設定」)
 ├ _diagram/static/  interactive/ 所有主題共用的圖 (references/page/infographics.md「圖檔的位置與命名」)
 ├ kernel/_tree.js  kernel.html  virtual-memory.html
 └ process/process.html          前提頁 (單頁主題不需要 _tree.js)
@@ -57,16 +57,18 @@ terms: { 'process': { def: '執行中的程式', href: '../process/process.html'
 - 每次新增、刪除頁面或改了前提連結，都執行 `python3 scripts/build_index.py <根目錄>`
 - 使用者刪掉主題資料夾後也要重跑；仍連著它的頁面要在回覆中列出
 
-## 編輯此頁
+## 根目錄設定
 
-每頁 header 右側的編輯按鈕，連到 GitHub 編輯該頁的網址 (不是協作者的人按下會自動 fork、開 PR)。整個根目錄只設定一次，寫在 `<根目錄>/explainer.json`：
+整個根目錄共用的設定寫在 `<根目錄>/explainer.json`，每一項都選用：
 
 ```json
-{ "repo": "https://github.com/<owner>/<repo>", "branch": "main", "path": "explain" }
+{ "title": "<站名>", "repo": "https://github.com/<owner>/<repo>", "branch": "main", "path": "explain" }
 ```
 
-- `repo`：上游 repo 的網址；照維護者給的寫，不從 `git remote` 推 (fork 的 remote 指向 fork)
-- `branch`：預設 `main`
-- `path`：根目錄在 repo 裡的路徑；根目錄就是 repo 根時省略
-- 每頁的連結是 `<repo>/edit/<branch>/<path>/<主題>/<頁面>.html`
-- 改完重跑 build_index.py 才生效；沒有這個檔或沒有 `repo` 時不顯示按鈕
+- `title`：站名，用在索引頁的標題、每頁麵包屑的第一項與左欄最上方的索引連結；省略時是 All Topics
+- 編輯此頁：每頁 header 右側的編輯按鈕，連到 GitHub 編輯該頁的網址 (不是協作者的人按下會自動 fork、開 PR)；沒有 `repo` 時不顯示按鈕
+    - `repo`：上游 repo 的網址；照維護者給的寫，不從 `git remote` 推 (fork 的 remote 指向 fork)
+    - `branch`：預設 `main`
+    - `path`：根目錄在 repo 裡的路徑；根目錄就是 repo 根時省略
+    - 每頁的連結是 `<repo>/edit/<branch>/<path>/<主題>/<頁面>.html`
+- 改完重跑 build_index.py 才生效
